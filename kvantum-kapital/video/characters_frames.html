@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'Montserrat',sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg{position:absolute;left:0;top:0}
+</style></head>
+<body><div id="stage"></div>
+<script>
+const W=1080,H=1920,INK='#1F1D2B',SK='#F2C9A0',SK2='#E0AE84';
+const ROMA={name:'РОМА',hair:'spiky',hairC:'#7A4A22',hood:'#22B573',hoodD:'#178A56',pants:'#26315C',shoe:'#FFFFFF'};
+const TIM ={name:'ТИМ', hair:'flat', hairC:'#1E1A2E',hood:'#8B5CF6',hoodD:'#6B3FE0',pants:'#2B2A35',shoe:'#24222E'};
+const st=`stroke="${INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
+
+function face(e){
+  // head center at 0,0 r=150
+  let s='';
+  const look={n:[6,-14],up:[4,-18],side:[16,-6],down:[0,8]}[e.look||'n'];
+  const pr=e.shock?12:20;
+  [-62,62].forEach((x,i)=>{
+    s+=`<ellipse cx="${x}" cy="-10" rx="40" ry="${e.shock?46:42}" fill="#fff" ${st}/>`;
+    s+=`<circle cx="${x+look[0]}" cy="${-10+look[1]}" r="${pr}" fill="${INK}"/><circle cx="${x+look[0]+7}" cy="${-17+look[1]}" r="6" fill="#fff"/>`;
+    if(e.lid) s+=`<path d="M${x-42} -12 Q${x} -60 ${x+42} -12 Z" fill="${SK}" ${st}/>`;
+    const by=e.brow||0, tilt=(e.angry? (i?-10:10):0)+(e.sad?(i?10:-10):0);
+    s+=`<path d="M${x-36} ${-70+by+tilt} Q${x} ${-84+by} ${x+36} ${-70+by-tilt}" stroke="${INK}" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+  });
+  s+=`<path d="M-6 38 q10 12 0 18" stroke="${SK2}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  s+=`<ellipse cx="-95" cy="50" rx="26" ry="14" fill="#F59A8B" opacity=".35"/><ellipse cx="95" cy="50" rx="26" ry="14" fill="#F59A8B" opacity=".35"/>`;
+  const m=e.mouth||'flat';
+  if(m==='flat') s+=`<path d="M-40 82 Q0 92 40 80" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='smile') s+=`<path d="M-48 72 Q0 118 48 72" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='talk') s+=`<path d="M-46 70 Q0 136 46 70 Z" fill="#5B1F2B" ${st}/><ellipse cx="4" cy="100" rx="22" ry="11" fill="#F08A97"/>`;
+  if(m==='o') s+=`<ellipse cx="0" cy="88" rx="24" ry="30" fill="#5B1F2B" ${st}/>`;
+  if(m==='wavy') s+=`<path d="M-40 88 q13 -12 26 0 t26 0 t26 0" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='smirk') s+=`<path d="M-36 86 Q10 96 46 68" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(e.sweat) s+=`<path d="M150 -70 q-22 34 0 46 q22 -12 0 -46z" fill="#7CC8F5" ${st}/>`;
+  return s;
+}
+function hair(c){
+  if(c.hair==='spiky') return `<path d="M-150 -10 L-158 -90 L-132 -78 L-138 -150 L-96 -120 L-80 -190 L-44 -140 L-10 -205 L18 -146 L60 -192 L76 -128 L126 -158 L118 -96 L160 -100 L150 -10 Q140 -110 60 -112 Q0 -96 -60 -112 Q-140 -110 -150 -10Z" fill="${c.hairC}" ${st}/>`;
+  return `<path d="M-152 0 Q-170 -160 0 -168 Q170 -160 152 0 Q150 -90 90 -104 Q0 -120 -90 -104 Q-150 -90 -152 0Z" fill="${c.hairC}" ${st}/><path d="M-30 -150 Q20 -158 60 -146" stroke="#fff" stroke-opacity=".25" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+}
+function armPath(c,side,pose){
+  // shoulder at (±95,250) relative to body origin (neck at 0,200)
+  const sx=side*92, sy=250;
+  let pts;
+  if(pose==='down') pts=[[sx,sy],[side*140,380],[side*95,470]];
+  else if(pose==='up') pts=[[sx,sy],[side*200,250],[side*230,110]];
+  else if(pose==='chest') pts=[[sx,sy],[side*150,400],[side*40,370]];
+  else if(pose==='chin') pts=[[sx,sy],[side*150,330],[side*60,150]];
+  else if(pose==='hip') pts=[[sx,sy],[side*190,350],[side*120,440]];
+  const d=`M${pts[0][0]} ${pts[0][1]} Q${pts[1][0]} ${pts[1][1]} ${pts[2][0]} ${pts[2][1]}`;
+  return `<path d="${d}" stroke="${INK}" stroke-width="66" fill="none" stroke-linecap="round"/><path d="${d}" stroke="${c.hood}" stroke-width="54" fill="none" stroke-linecap="round"/>
+  <circle cx="${pts[2][0]}" cy="${pts[2][1]}" r="30" fill="${SK}" ${st}/>`;
+}
+function person(c,x,y,sc,e={},props=''){
+  // origin at feet center; body built upward. head center at (0,-560)
+  const L=e.armL||'down',R=e.armR||'down';
+  let s=`<g transform="translate(${x} ${y}) scale(${sc})">`;
+  s+=`<ellipse cx="0" cy="8" rx="190" ry="26" fill="#000" opacity=".10"/>`;
+  s+=`<g transform="translate(0 -760)">`; // body coordinate: neck at y=200, feet at 760
+  // legs
+  s+=`<rect x="-78" y="460" width="64" height="270" rx="10" fill="${c.pants}" ${st}/><rect x="14" y="460" width="64" height="270" rx="10" fill="${c.pants}" ${st}/>`;
+  s+=`<ellipse cx="-56" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/><ellipse cx="56" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/>`;
+  // hood back
+  s+=`<path d="M-110 230 Q-100 180 0 176 Q100 180 110 230 Z" fill="${c.hoodD}" ${st}/>`;
+  // torso
+  s+=`<path d="M-118 250 Q-120 220 -80 214 L80 214 Q120 220 118 250 L130 470 Q0 492 -130 470 Z" fill="${c.hood}" ${st}/>`;
+  s+=`<path d="M-70 380 L70 380 L84 450 L-84 450 Z" fill="${c.hoodD}" opacity=".35" ${st}/>`;
+  s+=`<path d="M-40 214 Q0 252 40 214" fill="#fff" opacity=".9" ${st}/>`;
+  s+=`<line x1="-22" y1="236" x2="-24" y2="300" stroke="#fff" stroke-width="7" stroke-linecap="round"/><line x1="22" y1="236" x2="24" y2="300" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="-24" cy="304" r="6" fill="#fff"/><circle cx="24" cy="304" r="6" fill="#fff"/>`;
+  s+=armPath(c,-1,L)+armPath(c,1,R);
+  s+=props;
+  // head
+  s+=`<g transform="translate(0 40)">`;
+  s+=`<ellipse cx="-150" cy="10" rx="26" ry="36" fill="${SK}" ${st}/><ellipse cx="150" cy="10" rx="26" ry="36" fill="${SK}" ${st}/>`;
+  s+=`<circle cx="0" cy="0" r="152" fill="${SK}" ${st}/>`;
+  s+=hair(c)+face(e)+`</g>`;
+  s+=`</g></g>`;
+  return s;
+}
+function card(x,y,w,head,headC,val,sub,unitC){
+  return `<g transform="translate(${x} ${y})"><rect x="4" y="8" width="${w}" height="210" rx="26" fill="#000" opacity=".12"/>
+  <rect width="${w}" height="210" rx="26" fill="#fff" stroke="${INK}" stroke-width="5"/>
+  <path d="M0 26 Q0 0 26 0 H${w-26} Q${w} 0 ${w} 26 V62 H0Z" fill="${headC}"/>
+  <text x="26" y="44" font-family="Montserrat" font-weight="900" font-size="30" fill="#fff">${head}</text>
+  <text x="${w-22}" y="44" text-anchor="end" font-family="Montserrat" font-weight="800" font-size="20" fill="#fff" opacity=".9">${sub}</text>
+  <text x="${w/2}" y="150" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="68" fill="${INK}">${val}</text></g>`;
+}
+function counter(label,val,warn){
+  return `<g transform="translate(540 150)"><rect x="-175" y="0" width="350" height="120" rx="22" fill="#25233A"/><rect x="-115" y="-16" width="10" height="34" rx="5" fill="#bbb"/><rect x="105" y="-16" width="10" height="34" rx="5" fill="#bbb"/>
+  <text x="-80" y="80" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="34" fill="#FFD23F">${label}</text>
+  <text x="70" y="88" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="74" fill="${warn?'#FF5A5A':'#fff'}">${val}</text></g>`;
+}
+function popup(y,l1,l2,c2){
+  return `<g transform="translate(540 ${y})"><rect x="-350" y="8" width="700" height="150" rx="24" fill="#000" opacity=".12"/><rect x="-350" y="0" width="700" height="150" rx="24" fill="#fff" stroke="${INK}" stroke-width="5"/>
+  <text y="62" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" fill="${INK}">${l1}</text>
+  <text y="116" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="${c2||'#E2553A'}">${l2}</text></g>`;
+}
+function caption(words){ // words: array; '*w' = highlighted
+  const fs=64; let lines=[[]],len=0;
+  words.forEach(w=>{const t=w.replace('*','');if(len+t.length>19&&lines[lines.length-1].length){lines.push([]);len=0}lines[lines.length-1].push(w);len+=t.length+1});
+  let s='';
+  lines.forEach((ln,i)=>{
+    const y=1560+i*78;
+    const spans=ln.map(w=>w.startsWith('*')?`<tspan fill="#FFD23F">${w.slice(1)}</tspan>`:`<tspan fill="#fff">${w}</tspan>`).join(' ');
+    s+=`<text x="540" y="${y}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="${fs}" stroke="${INK}" stroke-width="16" stroke-linejoin="round" paint-order="stroke">${spans}</text>`;
+  });
+  return s;
+}
+const calc=`<g transform="translate(70 290) rotate(-6)"><rect x="-50" y="0" width="100" height="140" rx="14" fill="#9AA3B5" stroke="${INK}" stroke-width="5"/><rect x="-36" y="14" width="72" height="30" rx="5" fill="#CFE8C8" stroke="${INK}" stroke-width="3"/>${[0,1,2].map(r=>[0,1,2].map(k=>`<rect x="${-34+k*24}" y="${56+r*26}" width="18" height="18" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/>`).join('')).join('')}</g>`;
+const bubble=`<g transform="translate(60 330)"><circle r="78" fill="#BFEFFF" fill-opacity=".55" stroke="${INK}" stroke-width="5"/><ellipse cx="-26" cy="-28" rx="20" ry="11" fill="#fff" transform="rotate(-30 -26 -28)"/><text y="26" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="78" fill="#E0A800">¥</text></g>`;
+
+function bg(){
+  return `<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDEBD8"/><stop offset="1" stop-color="#F7D6B5"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#wall)"/>
+  <circle cx="960" cy="560" r="330" fill="#FBDCC0" opacity=".7"/><circle cx="60" cy="760" r="260" fill="#FBDCC0" opacity=".6"/>
+  <rect y="1480" width="${W}" height="440" fill="#EBC49C"/><rect y="1476" width="${W}" height="8" fill="#D9A97E"/>`;
+}
+
+const TWO_X=[340,740];
+const scenes={
+1:()=>bg()+card(90,330,400,'ВОПРОС','#E2553A','1990 → ?','')+person(ROMA,320,1500,1,{look:'side',mouth:'flat'})+person(TIM,760,1500,1,{look:'side',mouth:'talk',brow:-6},'')+caption(['Спорим,','есть','страна,','которая','*застряла','в','1990-м?']),
+2:()=>bg()+counter('ГОД','1989')+card(90,330,430,'АКЦИИ','#2E7BE6','↑ ↑ ↑','NIKKEI')+card(560,330,430,'ЗЕМЛЯ','#22B573','↑ ↑ ↑','ТОКИО')+person(ROMA,470,1990,1.5,{look:'n',mouth:'talk',brow:-14},'',)+caption(['Я','бы','всё','в','*акции','вложил!']),
+3:()=>bg()+counter('ГОД','1989')+popup(380,'ДВОРЕЦ В ТОКИО','дороже всей Калифорнии','#2E7BE6')+person(ROMA,120,1990,1.5,{look:'side',mouth:'o',shock:1})+person(TIM,720,1990,1.5,{look:'side',mouth:'talk',armR:'up'})+caption(['Участок','под','дворцом','стоил','дороже','*всей','*Калифорнии.']),
+4:()=>bg()+counter('ГОД','1990',1)+card(90,330,430,'АКЦИИ','#E2553A','−60%','ОБВАЛ')+card(560,330,430,'ЗЕМЛЯ','#E2553A','↓ ↓ ↓','ТОКИО')+person(ROMA,500,1990,1.5,{look:'up',mouth:'wavy',shock:1,sweat:1,sad:1,brow:-6,armR:'chest'})+caption(['Подожди…','акции','*упали?']),
+5:()=>bg()+counter('ГОД','1998')+popup(360,'ЦЕНЫ ПАДАЮТ','= все ждут и не покупают','#E2553A')+person(ROMA,330,1500,1,{look:'side',mouth:'flat',armR:'chin',lid:1})+person(TIM,760,1500,1,{look:'side',mouth:'smirk',armL:'hip',armR:'hip'})+caption(['…Ну','тогда','я','тоже','*подожду.']),
+6:()=>bg()+counter('ГОД','2024')+card(90,330,430,'РЕКОРД','#2E7BE6','1989','NIKKEI')+card(560,330,430,'ВЕРНУЛСЯ','#22B573','2024','NIKKEI')+person(ROMA,480,1990,1.5,{look:'down',mouth:'o',shock:1,sweat:1,armR:'chest'},calc)+caption(['Это','что,','*34','*года?!'])
+};
+function render(n){document.getElementById('stage').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${scenes[n]()}</svg>`}
+render(1);
+</script></body></html>
