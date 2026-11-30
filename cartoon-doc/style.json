@@ -1,0 +1,19 @@
+{
+  "name": "cartoon-doc",
+  "about": "Стиль-библия формата: документальный explainer с рисованными стик-фигурками с круглыми головами. Префикс и суффикс автоматически добавляются к описанию каждой сцены.",
+  "video": {"w": 1920, "h": 1080, "fps": 30, "gap_sec": 0.25, "words_per_sec_ru": 2.4, "words_per_sec_en": 2.7},
+  "caption": {
+    "font_ru": "fonts/Oswald-Bold.ttf",
+    "font_en": "fonts/Anton-Regular.ttf",
+    "size_rel": 0.125,
+    "border_rel": 0.009,
+    "bottom_rel": 0.04,
+    "color": "white",
+    "border": "black",
+    "uppercase": true
+  },
+  "camera": {"zoom_from": 1.0, "zoom_to": 1.08, "pan_rel": 0.05, "cycle": ["in", "pan_right", "out", "pan_left", "in_up"]},
+  "prompt_prefix": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: ",
+  "prompt_suffix": " The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "negative": "text, letters, words, watermark, logo, signature, realistic photo, 3D render, anime, extra fingers, detailed faces, noses"
+}

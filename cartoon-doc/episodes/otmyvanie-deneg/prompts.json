@@ -1,0 +1,932 @@
+[
+ {
+  "file": "images/scene_001.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man in a black cap and grey hoodie carries a cardboard box into a grand marble bank hall with columns and a queue behind velvet ropes. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Конец двухтысячных. Люди мексиканского картеля Синалоа заходят в отделения банка с картонными коробками.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_002.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of a cardboard box sliding perfectly through a bank teller's glass window, a calm female teller with a hair bun behind the glass. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Коробки не случайные. Их размер подогнан ровно под окошко кассира.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_003.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a teller's counter seen from above, open box overflowing with tight bundles of green dollar bills. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Внутри наличные. Иногда сотни тысяч долларов за один день.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_004.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a long row of bank teller windows, many round-headed people each pushing identical boxes through, the teller nodding. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И банк их принимал.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_005.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a giant glass skyscraper bank headquarters at dusk towering over a busy city street full of tiny round-headed people. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это был HSBC — один из крупнейших банков планеты.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_006.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old paper map of Mexico and the USA, a glowing green river of banknotes flowing from Mexico north across the border, tiny figures watching. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "По данным американских прокуроров, через него картели провели в США больше восьмисот восьмидесяти миллионов долларов.",
+  "caption": "$880 000 000"
+ },
+ {
+  "file": "images/scene_007.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two round-headed men in suits at a long wooden table, one slides a giant cheque across. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2012 году банк согласился заплатить почти два миллиарда, чтобы закрыть дело.",
+  "caption": "$1,9 МЛРД"
+ },
+ {
+  "file": "images/scene_008.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a dirty crumpled banknote going into a washing machine and coming out crisp and shining, a round-headed man staring in awe. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это и есть отмывание денег. Грязные деньги превращают в деньги, которые выглядят чистыми.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_009.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a dark wall covered in pinned diagrams, red strings and photos, a detective-like round-headed figure in a trench coat studying it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Способов придумали десятки.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_010.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a heavy steel vault door with one tiny visible crack glowing, a round-headed investigator shining a flashlight on it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Одни простые, другие гениальные. Но у каждого есть слабое место.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_011.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a long corridor of nine numbered doors receding into darkness, a round-headed investigator with a lantern at the first door. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Разберём их по порядку — от самого древнего трюка до самого нового — и посмотрим, как ловят каждый.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_012.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed criminal in a cheap suit sitting on a mountain of cash, scratching his head, confused. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сначала — зачем вообще отмывать деньги?",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_013.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a gloomy basement stuffed floor to ceiling with stacks of cash, a single bare light bulb. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "У преступности странная проблема.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_014.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man trying to pay at a fancy shop counter with a dirty sack of cash, the clerk raising an eyebrow. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Она приносит много денег. Но не тех.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_015.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a cluttered 1980s office, a round-headed accountant with glasses buried behind piles of cash and ledgers. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Картель Пабло Эскобара зарабатывал столько наличных, что, по словам его брата Роберто, бухгалтера картеля,",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_016.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a desk with a huge pile of rubber bands and neatly banded cash bricks. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "только на резинки для купюр уходило две с половиной тысячи долларов в месяц.",
+  "caption": "$2 500 В МЕСЯЦ"
+ },
+ {
+  "file": "images/scene_017.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an open ledger, a pencil writing 10% LOST, cash stacks fading in the background. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А около десяти процентов денег просто списывали как потерю.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_018.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: rats chewing through moldy bundles of banknotes in a damp underground storage, puddles on the floor. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Крысы прогрызали пачки, сырость гноила купюры.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_019.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man with a duffel bag of cash standing in front of a luxurious mansion with a SOLD sign. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "С такими деньгами нельзя просто прийти и купить особняк.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_020.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a stern round-headed tax official in glasses leaning over a desk, pointing at a document, a question mark floating. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сразу спросят: откуда деньги?",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_021.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man writing a fake story in a thick book titled LEGEND by candlelight. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Поэтому у отмывания одна задача — дать грязным деньгам правдоподобную историю.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_022.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: three big stone steps leading up to a shining door, labeled 1, 2, 3 with chalk. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Почти все схемы идут в три шага.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_023.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man pushing a wheelbarrow of cash into the open door of a bank. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Шаг первый — размещение. Наличные нужно занести в финансовую систему.",
+  "caption": "1. РАЗМЕЩЕНИЕ"
+ },
+ {
+  "file": "images/scene_024.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a tangled maze of glowing pipes with coins racing through them in every direction. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Шаг второй — расслоение. Деньги гоняют туда-сюда, пока никто не поймёт, откуда они взялись.",
+  "caption": "2. РАССЛОЕНИЕ"
+ },
+ {
+  "file": "images/scene_025.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a smiling round-headed man in a crisp suit receiving a clean shining briefcase of money from a pipe outlet. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Шаг третий — интеграция. Деньги возвращаются уже как совершенно законные.",
+  "caption": "3. ИНТЕГРАЦИЯ"
+ },
+ {
+  "file": "images/scene_026.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: banknotes hanging on a clothesline to dry in the sun on a rooftop, a round-headed man with clothespins. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Замочить, прополоскать, высушить.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_027.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a 1920s street, a laundromat storefront with a gangster in a fedora silhouetted in the window, sepia tones. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кстати, название, скорее всего, никак не связано с Аль Капоне и прачечными.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_028.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the same gangster photo being crossed out with a big red X by a round-headed historian. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Эта история, вероятнее всего, миф.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_029.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a 1970s newsroom with typewriters and newspapers with blurred headlines, round-headed reporters busy. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Выражение прижилось в начале семидесятых, во время Уотергейтского скандала,",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_030.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an envelope of cash travelling along a dotted line from Washington down to Mexico and back on an old map. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "когда предвыборные деньги тихо прогоняли через Мексику, чтобы скрыть их источник.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_031.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a small rundown car wash on a grey suburban street, a bored round-headed owner on a plastic chair. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер один. Наличный бизнес.",
+  "caption": "#1 НАЛИЧНЫЙ БИЗНЕС"
+ },
+ {
+  "file": "images/scene_032.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a dusty ancient book opened to a page showing a drawing of a coin and a shop. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Самый старый трюк в книге.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_033.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a row of three shopfronts: a car wash, a pizza restaurant and a laundromat, warm lights on a rainy evening. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "У тебя бизнес, где почти все платят наличными. Автомойка, ресторан, прачечная.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_034.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man secretly stuffing extra cash into a cash register at closing time. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В конце дня ты докладываешь грязные деньги в кассу и записываешь их как выручку.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_035.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the car wash with just a few cars, an almost empty lot. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Твоя мойка помыла двадцать машин.",
+  "caption": "20 МАШИН"
+ },
+ {
+  "file": "images/scene_036.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man writing long rows of tally marks in an accounting book. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А в книгах — двести.",
+  "caption": "В КНИГАХ: 200"
+ },
+ {
+  "file": "images/scene_037.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man proudly handing a tax form to a clerk who stamps it APPROVED. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ты даже платишь с них налог. И теперь это выглядит как честный доход.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_038.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed investigator in a beige trench coat with a magnifying glass and a stopwatch inside the car wash tunnel. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Физика.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_039.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an absurdly long traffic jam of cars winding for miles toward a tiny car wash. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Мойка может помыть только столько машин.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_040.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a tiny pizza oven buried under an impossible mountain of pizza boxes, two cooks panicking. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пиццерия может продать только столько пицц.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_041.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a street of identical cafes, one with a red flag waving on its roof. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Следователи сравнивают бизнес с похожими.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_042.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a bar chart drawn on a cafe chalkboard, one bar ten times taller than the others. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Если одно крошечное кафе зарабатывает в десять раз больше всех соседей — это красный флаг.",
+  "caption": "×10"
+ },
+ {
+  "file": "images/scene_043.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an investigator with a magnifying glass inspecting a few flour sacks in a dim storeroom. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Можно посчитать даже то, что бизнес закупает.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_044.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: split image: a towering stack of pizza boxes on the left, one lonely flour sack on the right, a sweating cook in the middle. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ресторан продаёт тысячи пицц в день, а муки покупает на сотню? Придётся объясниться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_045.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a long line of identical small round-headed people in blue clothes snaking toward a bank at night. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер два. Смёрфинг.",
+  "caption": "#2 СМЁРФИНГ"
+ },
+ {
+  "file": "images/scene_046.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: dozens of tiny figures each carrying a single banknote like ants carrying leaves. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Название — от множества маленьких людей, делающих маленькую работу.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_047.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a bank form with a big stamp and a red line at a number, an official with a clipboard. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В США банк обязан сообщать властям о любом наличном взносе больше десяти тысяч долларов.",
+  "caption": "$10 000"
+ },
+ {
+  "file": "images/scene_048.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a boss round-headed man handing out envelopes of cash to a crowd of helpers in a parking lot. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Поэтому вместо одного большого взноса преступники нанимают армию помощников.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_049.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a city map with many little bank icons, little figures walking to each one, calendar pages flying. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Каждый кладёт немного — в разных банках, в разные дни.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_050.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a calm bank clerk looking at a spreadsheet of small deposits, everything green. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "На бумаге — ничего подозрительного.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_051.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a computer screen in a dark room showing a pattern of deposits forming a glowing line just under a red threshold. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Закономерности.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_052.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a robot-like monitoring computer with a red alarm lamp flashing, an analyst leaning in. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Банковские программы ищут как раз такое — кучу взносов чуть-чуть ниже порога.",
+  "caption": "$9 900"
+ },
+ {
+  "file": "images/scene_053.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: handcuffs lying on a stack of small deposit slips. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И вот поворот. Дробить взносы нарочно, чтобы уйти от отчёта, — уже само по себе преступление.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_054.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a surprised round-headed man holding perfectly clean banknotes while a police officer taps his shoulder. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это называется структурирование. Даже если сами деньги были чистыми.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_055.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a glamorous casino floor with roulette tables, chandeliers and slot machines. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер три. Казино.",
+  "caption": "#3 КАЗИНО"
+ },
+ {
+  "file": "images/scene_056.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man dumping a bag of cash at the casino cashier window, receiving towers of chips. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Заходишь с сумкой наличных. Покупаешь фишки.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_057.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the man at a blackjack table pushing a small stack of chips, barely looking at the cards. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пару раз играешь. Немного проигрываешь.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_058.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the cashier handing the man an official casino cheque. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Потом обналичиваешь остаток и просишь чек.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_059.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the man grinning, holding the cheque above his head like a trophy, confetti. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Теперь у твоих денег есть легенда: выигрыш в казино.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_060.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a wall of security monitors in a dark casino control room, guards watching. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Казино тоже следят.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_061.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a ceiling dome camera close-up, its lens reflecting the gaming floor. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Они обязаны сообщать о крупных наличных операциях, а камеры видят всё.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_062.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: on a monitor, the man sitting idle beside a huge pile of chips, circled in red. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто покупает фишек на целое состояние и почти не играет — тот не игрок.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_063.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a mountain of twenty-dollar bills on a casino counting table, staff overwhelmed. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В Канаде расследование выяснило: в 2015 году одно казино под Ванкувером за месяц приняло тринадцать с половиной миллионов долларов двадцатками.",
+  "caption": "$13 500 000"
+ },
+ {
+  "file": "images/scene_064.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two round-headed men carrying bulging hockey bags into a casino entrance. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Часть денег приносили в хоккейных сумках.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_065.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a big rusty container ship docked at a port at dusk with cranes. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер четыре. Торговая.",
+  "caption": "#4 ТОРГОВЛЯ"
+ },
+ {
+  "file": "images/scene_066.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: stacks of colorful shipping containers, one container slightly open with green glow inside. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Здесь деньги прячут внутри обычной международной торговли.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_067.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an open shipping container full of boxes of cheap plastic pens. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Представь: компания продаёт партнёру за границей контейнер дешёвых ручек.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_068.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an invoice on a desk with a huge number, a round-headed clerk winking. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ручки стоят десять тысяч долларов, а в счёте написано — миллион.",
+  "caption": "$10 000 → $1 000 000"
+ },
+ {
+  "file": "images/scene_069.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a wire transfer flying as a glowing paper plane over the ocean. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Покупатель платит миллион.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_070.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a briefcase of money disguised in a cardboard pen box on a conveyor through customs. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И почти миллион пересекает границу под видом сделки.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_071.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a luxury car in a container labeled with a tiny price tag. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Работает и наоборот — когда товар оценивают гораздо дешевле, чем он стоит.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_072.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a smoky back room where dollars and pesos are exchanged across a table. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Самая известная версия — чёрный рынок обмена песо.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_073.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a map with dollars in the USA and pesos in Colombia connected by arrows. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Наркодоллары в США меняли на песо в Колумбии.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_074.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: trucks loaded with washing machines and electronics driving onto a ship bound south. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А на сами доллары покупали товары и везли их обратно в Колумбию.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_075.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a stern official at a press podium with flags behind. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Американские власти однажды назвали это самой эффективной системой отмывания в Западном полушарии.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_076.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a customs officer with a magnifying glass looking at a single pen. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Цены.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_077.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a pen on a scale against a heavy gold bar, a customs officer gasping. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Таможня сверяет заявленные цены с рыночными. Ручка за сто долларов сразу бросается в глаза.",
+  "caption": "РУЧКА ЗА $100"
+ },
+ {
+  "file": "images/scene_078.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an empty office with dusty floors and only a nameplate on the door. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер пять. Подставная компания.",
+  "caption": "#5 ФИРМА-ПУСТЫШКА"
+ },
+ {
+  "file": "images/scene_079.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a stamped registration certificate lying alone in a dark empty room. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Компания, которая существует только на бумаге.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_080.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an overstuffed mailbox on a crumbling wall, a round-headed man shrugging next to it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ни офиса, ни сотрудников, ни товаров. Только название, регистрация и банковский счёт.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_081.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: colorful nesting dolls lined up on a wooden shelf from big to tiny. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А теперь вложи одну такую компанию в другую, и в третью — каждую в своей стране.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_082.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an endless chain of paper documents snaking from a city across the sea to a tiny palm island. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В итоге деньгами владеет компания, которой владеет траст, которым владеет фирма на острове, — а имени настоящего хозяина нет нигде.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_083.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an office building at night bursting open with millions of papers flying out over the street. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2016 году утечка под названием «Панамское досье» раскрыла одиннадцать с половиной миллионов документов одной юридической фирмы.",
+  "caption": "11 500 000 ДОКУМЕНТОВ"
+ },
+ {
+  "file": "images/scene_084.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an island seen from above, completely covered by a crowd of tiny figures. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В них нашлось больше двухсот четырнадцати тысяч офшорных компаний.",
+  "caption": "214 000"
+ },
+ {
+  "file": "images/scene_085.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a sunny harbor with sailboats, a businessman walking calmly with a briefcase. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не все они были преступными. Офшоры бывают вполне законными.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_086.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a faceless figure in a white mask and a suit standing in thick fog with a briefcase. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но утечка показала, как легко система прячет, кто чем владеет на самом деле.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_087.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a fountain pen hovering over a signature line, a nervous hand. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Кто-то всегда должен поставить подпись.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_088.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the masked figure's white mask being pulled off by a gloved hand. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Утечки, информаторы и новые реестры настоящих владельцев срывают маски.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_089.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a luxury showroom with a yacht model, paintings, a diamond necklace and a mansion photo. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер шесть. Купить что-то дорогое.",
+  "caption": "#6 РОСКОШЬ"
+ },
+ {
+  "file": "images/scene_090.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: four framed panels: a villa, a painting, a yacht, jewelry. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Недвижимость, искусство, яхты, драгоценности.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_091.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a giant mouth-shaped mansion swallowing a stream of cash. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Крупная покупка проглатывает огромную сумму разом, а потом её продают — как обычную прибыль.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_092.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an auction house, a round-headed auctioneer with a gavel, paddles raised. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Особенно удобно искусство. Картина стоит столько, сколько за неё согласны заплатить.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_093.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a modern skyline of Kuala Lumpur at night with twin towers. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Самый громкий пример — скандал с 1MDB.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_094.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a government building with a fund nameplate, flags waving. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это малайзийский государственный фонд, созданный, чтобы развивать страну.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_095.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a vault door wide open, an empty vault with cash trails leading out. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Американские прокуроры говорят, что из него украли около четырёх с половиной миллиардов долларов.",
+  "caption": "$4 500 000 000"
+ },
+ {
+  "file": "images/scene_096.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a globe with glowing money routes crisscrossing between banks. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Деньги шли через подставные компании и банки по всему миру.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_097.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man in sunglasses with shopping bags full of cash. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А потом отправились по магазинам.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_098.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a superyacht at sea at sunset, impressionist paintings hanging in its lounge. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Особняки в Беверли-Хиллз и Нью-Йорке. Суперъяхта. Картины Моне и Ван Гога.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_099.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a film set with a camera crane and a director's chair, clapperboard without text. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Эти деньги даже помогли снять голливудский фильм — «Волк с Уолл-стрит».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_100.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed audience in a cinema laughing awkwardly. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Фильм о финансовом мошенничестве, частично оплаченный финансовым мошенничеством.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_101.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: paparazzi flashes around a round-headed man stepping off a yacht. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Траты привлекают внимание.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_102.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a crowd of journalists and investigators pointing at a giant price tag on a mansion. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Чем ярче покупка, тем больше людей спрашивают, кто за неё заплатил.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_103.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: agents carrying framed paintings out of a mansion into a van. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2019 году человек, которого называли центром схемы, согласился отказаться от активов примерно на семьсот миллионов долларов, включая часть тех картин.",
+  "caption": "$700 000 000"
+ },
+ {
+  "file": "images/scene_104.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a small bank branch at night with a banker covering his eyes with both hands. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер семь. Найти банк, который закрывает глаза.",
+  "caption": "#7 СВОЙ БАНК"
+ },
+ {
+  "file": "images/scene_105.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a smiling banker waving a crowd of shady figures through an open door without looking. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Почти любой схеме рано или поздно нужен банк. Проще всего — банк, который не задаёт вопросов.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_106.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a modest bank branch in a snowy old European town, a river of euros flowing out of it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "С 2007 по 2015 год маленький эстонский филиал Danske Bank провёл для иностранных клиентов около двухсот миллиардов евро.",
+  "caption": "€200 000 000 000"
+ },
+ {
+  "file": "images/scene_107.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a waiting room filled with blank faceless cardboard cutout people. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Многие клиенты были подставными компаниями без всякого реального бизнеса.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_108.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a bank report with many lines highlighted in red. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Банк потом признал: значительная часть платежей, скорее всего, была подозрительной.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_109.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a tiny country on a map with a gigantic pile of euros towering over it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Двести миллиардов евро. Через один филиал в стране, где живёт около миллиона трёхсот тысяч человек.",
+  "caption": "1,3 МЛН ЖИТЕЛЕЙ"
+ },
+ {
+  "file": "images/scene_110.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an office worker at a desk late at night reading a file with a worried face. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Люди внутри.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_111.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man in a suit comparing a huge transaction list with an empty balance sheet. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Британский менеджер филиала, Говард Уилкинсон, заметил клиента, который гонял сотни миллионов, хотя по отчётности у него не было вообще никаких активов.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_112.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the man blowing a whistle in an office, papers flying. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2013 году он поднял тревогу.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_113.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: newspapers spinning toward the camera, blurred headlines. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Спустя годы его сигналы помогли раскрыть один из крупнейших скандалов с отмыванием в истории Европы.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_114.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a courtroom with a judge's gavel coming down. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2022 году Danske Bank признал вину в мошенничестве в США и согласился заплатить около двух миллиардов долларов.",
+  "caption": "$2 000 000 000"
+ },
+ {
+  "file": "images/scene_115.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a quiet old market alley at dusk with two small shops far apart. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер восемь. Деньги, которые никуда не едут.",
+  "caption": "#8 ХАВАЛА"
+ },
+ {
+  "file": "images/scene_116.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two merchants in distant cities shaking hands through a glowing line across a map. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В подпольном банкинге путешествуют не деньги, а доверие.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_117.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed customer handing cash to an old broker behind a shop counter. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Брокер в одном городе берёт твои наличные.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_118.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: in another country, another broker handing cash to a smiling family. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Его партнёр в другой стране выдаёт ту же сумму минус комиссия.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_119.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two brokers settling up with crates of goods and a handwritten ledger. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Расчёт между брокерами — потом. Иногда товарами, иногда через месяцы.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_120.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a warm family scene receiving money at the door of their home. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сетям вроде хавалы сотни лет, и большинство людей просто отправляет деньги семье.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_121.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a shady figure in a hood slipping cash to the broker in a dark alley. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но бумажного следа почти нет, поэтому ими пользуются и преступники.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_122.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a heavy handwritten ledger on scales that must balance. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Слабое место? Книги всё равно должны сходиться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_123.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an investigator flipping through the broker's ledger with a flashlight. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Расчёты оставляют следы — в торговле, в переводах и в записях самого брокера.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_124.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a dark room lit by a computer screen showing glowing golden coins. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Схема номер девять. Крипта.",
+  "caption": "#9 КРИПТА"
+ },
+ {
+  "file": "images/scene_125.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: golden coins flying freely over a mountain border fence, guards watching helplessly. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Многие думают, что криптовалюта — идеальный инструмент для отмывания. Ни банков, ни границ, ни имён.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_126.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a broken vault wall, a river of golden coins flowing out, a masked thief running. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2016 году хакеры увели с биржи Bitfinex около ста двадцати тысяч биткоинов.",
+  "caption": "120 000 BTC"
+ },
+ {
+  "file": "images/scene_127.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a small stack of golden coins on a table next to a price tag. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Тогда это было примерно семьдесят один миллион долларов.",
+  "caption": "$71 000 000"
+ },
+ {
+  "file": "images/scene_128.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a maze of glowing pipes splitting coins into dozens of smaller streams. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Годами монеты дробили и гоняли через десятки счетов, чтобы запутать след.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_129.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a table with gold coins and colorful gift cards, two figures dividing them. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Часть обменяли на золотые монеты, часть — на подарочные карты.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_130.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a nervous hacker at a desk, red warnings on his screen. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но у биткоина есть проблема.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_131.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: giant glowing open books chained together in a tunnel, tiny figures reading them. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Каждая транзакция записана навсегда — в публичном реестре, который может прочитать кто угодно.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_132.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: investigators following a glowing chain through a tunnel with flashlights. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Следователи прошли по цепочке.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_133.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: agents knocking at an apartment door, a laptop glowing inside. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В 2022 году в Нью-Йорке арестовали пару,",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_134.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a giant vault being sealed with golden coins inside. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "а правительство США изъяло украденные биткоины примерно на три целых шесть десятых миллиарда долларов.",
+  "caption": "$3 600 000 000"
+ },
+ {
+  "file": "images/scene_135.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a rocket-shaped price chart shooting through the roof. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Курс взлетел — и это стало крупнейшим финансовым изъятием в истории Минюста США.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_136.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a glowing diary with every page filled, held open by an investigator. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Крипта не спрятала деньги. Она вела про них идеальный дневник.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_137.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: nine doors in a corridor, all with red CLOSED signs, the investigator walking past. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Так какая схема лучшая? Никакая.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_138.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a trail of glowing green footprints made of coins leading across a dark city. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Потому что у всех одна и та же слабость. Деньги всегда оставляют след.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_139.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a 1930s Chicago street, a gangster in a fedora and pinstripe suit beside a vintage car, sepia. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Аль Капоне построил одну из самых известных преступных империй в истории.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_140.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: frustrated prosecutors in an old office surrounded by empty evidence boxes. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Большинство его преступлений прокуроры доказать не смогли.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_141.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old tax form with a big red stamp. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И в 1931 году его осудили за кое-что гораздо проще. За неуплату налогов.",
+  "caption": "НАЛОГИ"
+ },
+ {
+  "file": "images/scene_142.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a lavish 1930s mansion party with champagne, an empty income ledger on a table. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он жил как миллионер, а законного дохода, чтобы это объяснить, не было.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_143.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a prison cell door closing. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он получил одиннадцать лет.",
+  "caption": "11 ЛЕТ"
+ },
+ {
+  "file": "images/scene_144.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a modern investigator following a glowing money trail on a city map wall. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Следователи до сих пор работают так же. Им не нужно видеть преступление — они просто идут за деньгами.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_145.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a globe with a big translucent slice cut out glowing green. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А идти есть за чем. По оценке ООН, каждый год отмывается от двух до пяти процентов всей мировой экономики.",
+  "caption": "2–5% ВВП МИРА"
+ },
+ {
+  "file": "images/scene_146.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an ocean of cash waves crashing against a city. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это триллионы долларов.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_147.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a huge pile of money with a tiny bucket scooping a little. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А Европол, полиция Евросоюза, оценил: конфискуют лишь около одного процента преступных доходов в Европе.",
+  "caption": "≈1%"
+ },
+ {
+  "file": "images/scene_148.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a criminal's vault labeled with a question mark, a balance scale. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Почему это важно? Потому что именно отмывание делает преступность выгодной.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_149.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: three dark doorways side by side in a grim alley. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Наркотики. Мошенничество. Коррупция.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_150.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the damp basement again, rats on moldy cash, a single bulb swinging. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Без способа отмыть деньги вся эта прибыль почти бесполезна. Гниёт в подвалах. Её грызут крысы.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_151.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a criminal empire of cash collapsing like a house of cards. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Каждый раз, когда ловят схему, какое-то преступление перестаёт окупаться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_152.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an empty restaurant at night with lights on, no customers, a lonely waiter. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Так что в следующий раз, когда пройдёшь мимо пустого ресторана, который почему-то никогда не закрывается,",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_153.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the waiter polishing a glass and smiling suspiciously. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "может, у него просто очень преданные клиенты.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_154.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: across the street, an investigator in a trench coat watching from the shadows under a streetlight. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А может, где-то кто-то уже идёт по следу денег.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_155.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed narrator waving goodbye in front of a cozy desk with books and a globe. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Подпишись, чтобы не пропустить новые интересные темы об экономике.",
+  "caption": "ПОДПИШИСЬ"
+ }
+]
