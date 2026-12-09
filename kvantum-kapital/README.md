@@ -27,3 +27,8 @@ python assemble_voice.py episodes/<тема>
 python video/render_frames.py 0 N /abs/path/episodes/<тема>/anim.html
 ffmpeg -framerate 30 -i fr/%05d.jpg -i episodes/<тема>/dialog.mp3 -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest out.mp4
 ```
+
+## Длинные ролики (16:9, 5–10 мин, один диктор)
+- Делаются на ките анимации `lifeisakov-stack/kuhonnaya-banda` → `production/_kit/` (`bash production/_kit/new_video.sh <slug>`): Remotion, персонажи, камера, переходы, музыка, рендер чанками.
+- Голос диктора — `voices/narrator_ref.wav` (ключ `N` в `voices.json`): клонировать Qwen3-TTS 1.7B Base, по реплике на сцену (`production/newton-bubble/scripts/tts_clone.py`), проверять `verify_asr_ru.py` (Whisper small), слабые реплики переозвучивать `SEED=21`. Обработка «бархата»: highpass 70 · +3 дБ на 160 Гц · +1,5 дБ на 3,2 кГц · deesser · компрессор 3:1.
+- Эпизоды: `long/newton-bubble/` — «Ньютон против рынка» (пузырь Южных морей, 8:09): сценарий с источниками, `script.json`, тексты для публикации. Проект анимации — `kuhonnaya-banda/production/newton-bubble/`.
