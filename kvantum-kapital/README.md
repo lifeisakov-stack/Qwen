@@ -29,6 +29,7 @@ ffmpeg -framerate 30 -i fr/%05d.jpg -i episodes/<тема>/dialog.mp3 -c:v libx2
 ```
 
 ## Длинные ролики (16:9, 5–10 мин, один диктор)
+- **Персонажи — только канала:** Рома и Тим ведущими в кадре; любые другие люди (исторические герои, толпа) — в том же стиле. Риг для Remotion: `video/QPerson.tsx` (порт `person()` из `episodes/japan/anim.html`: `Roma`, `Tim`, `QPerson` с `body=hoodie|coat|dress`, `wig`, `tricorn`, эмоции, позы рук, ходьба). Шапка канала с `brand/avatar.jpg` слева вверху, концовка — аватарка + Рома и Тим + «ПОДПИШИСЬ».
 - Делаются на ките анимации `lifeisakov-stack/kuhonnaya-banda` → `production/_kit/` (`bash production/_kit/new_video.sh <slug>`): Remotion, персонажи, камера, переходы, музыка, рендер чанками.
 - Голос диктора — `voices/narrator_ref.wav` (ключ `N` в `voices.json`): клонировать Qwen3-TTS 1.7B Base, по реплике на сцену (`production/newton-bubble/scripts/tts_clone.py`), проверять `verify_asr_ru.py` (Whisper small), слабые реплики переозвучивать `SEED=21`. Обработка «бархата»: highpass 70 · +3 дБ на 160 Гц · +1,5 дБ на 3,2 кГц · deesser · компрессор 3:1.
 - Эпизоды: `long/newton-bubble/` — «Ньютон против рынка» (пузырь Южных морей, 8:09): сценарий с источниками, `script.json`, тексты для публикации. Проект анимации — `kuhonnaya-banda/production/newton-bubble/`.
