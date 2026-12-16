@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Montserrat';src:url('../../fonts/Montserrat.ttf');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'Montserrat',sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg{position:absolute;left:0;top:0}
+</style></head>
+<body><div id="stage"></div>
+<script>
+// Квантум Капитал — новогодний выпуск. Рома = Дед Мороз, Снегурочка = девушка в красном худи (из выпуска «Уборщик 8 миллионов»).
+const W=1080,H=1920,INK='#1F1D2B',SK='#F2C9A0',SK2='#E0AE84',FUR='#FFFFFF',FUR2='#E3EEF6';
+const DED ={name:'ДЕД МОРОЗ',kind:'ded', hood:'#E2343F',hoodD:'#B01F2B',pants:'#B01F2B',shoe:'#2A2433',trim:FUR,belt:'#F2C14E'};
+const SNEG={name:'СНЕГУРОЧКА',kind:'sneg',hood:'#58B6EE',hoodD:'#2F8FD1',pants:'#DCEFFB',shoe:'#FFFFFF',trim:FUR,hairC:'#2B2140',belt:'#FFFFFF'};
+const st=`stroke="${INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
+
+function face(e,c){
+  let s='';
+  const look={n:[6,-14],up:[4,-18],side:[16,-6],down:[0,8],left:[-16,-6]}[e.look||'n'];
+  const pr=e.shock?12:20;
+  [-62,62].forEach((x,i)=>{
+    s+=`<ellipse cx="${x}" cy="-10" rx="40" ry="${e.shock?46:42}" fill="#fff" ${st}/>`;
+    s+=`<circle cx="${x+look[0]}" cy="${-10+look[1]}" r="${pr}" fill="${INK}"/><circle cx="${x+look[0]+7}" cy="${-17+look[1]}" r="6" fill="#fff"/>`;
+    if(e.lid) s+=`<path d="M${x-42} -12 Q${x} -60 ${x+42} -12 Z" fill="${SK}" ${st}/>`;
+    if(c.kind==='sneg'&&!e.lid){const o=i?1:-1;s+=`<path d="M${x+o*30} -42 l${o*16} -14 M${x+o*38} -30 l${o*18} -8" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`;}
+    const by=e.brow||0, tilt=(e.angry? (i?-10:10):0)+(e.sad?(i?10:-10):0);
+    const bc=c.kind==='ded'?'#F4F6FA':INK, bw=c.kind==='ded'?18:12;
+    s+=`<path d="M${x-36} ${-70+by+tilt} Q${x} ${-84+by} ${x+36} ${-70+by-tilt}" stroke="${c.kind==='ded'?INK:bc}" stroke-width="${bw+(c.kind==='ded'?8:0)}" fill="none" stroke-linecap="round"/>`;
+    if(c.kind==='ded') s+=`<path d="M${x-36} ${-70+by+tilt} Q${x} ${-84+by} ${x+36} ${-70+by-tilt}" stroke="${bc}" stroke-width="${bw}" fill="none" stroke-linecap="round"/>`;
+  });
+  s+=`<path d="M-6 38 q10 12 0 18" stroke="${SK2}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  s+=`<ellipse cx="-95" cy="50" rx="26" ry="14" fill="#F59A8B" opacity="${c.kind==='ded'?0.6:0.35}"/><ellipse cx="95" cy="50" rx="26" ry="14" fill="#F59A8B" opacity="${c.kind==='ded'?0.6:0.35}"/>`;
+  if(c.kind==='ded') s+=beard();
+  const m=e.mouth||'flat';
+  if(m==='flat') s+=`<path d="M-40 82 Q0 92 40 80" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='smile') s+=`<path d="M-48 72 Q0 118 48 72" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='talk') s+=`<path d="M-46 70 Q0 136 46 70 Z" fill="#5B1F2B" ${st}/><ellipse cx="4" cy="100" rx="22" ry="11" fill="#F08A97"/>`;
+  if(m==='o') s+=`<ellipse cx="0" cy="88" rx="24" ry="30" fill="#5B1F2B" ${st}/>`;
+  if(m==='wavy') s+=`<path d="M-40 88 q13 -12 26 0 t26 0 t26 0" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(m==='smirk') s+=`<path d="M-36 86 Q10 96 46 68" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  if(c.kind==='ded') s+=`<path d="M0 60 Q-30 34 -70 48 Q-104 62 -96 80 Q-60 86 -30 74 Q-10 68 0 66 Q10 68 30 74 Q60 86 96 80 Q104 62 70 48 Q30 34 0 60Z" fill="${FUR}" ${st}/>`;
+  if(e.sweat) s+=`<path d="M150 -70 q-22 34 0 46 q22 -12 0 -46z" fill="#7CC8F5" ${st}/>`;
+  return s;
+}
+function beard(){
+  // пушистая борода от висков до груди, рот рисуется поверх
+  return `<path d="M-138 30 Q-150 120 -118 190 Q-96 250 -50 268 Q-24 300 0 290 Q24 300 50 268 Q96 250 118 190 Q150 120 138 30 Q128 70 96 90 Q60 60 0 64 Q-60 60 -96 90 Q-128 70 -138 30Z" fill="${FUR}" ${st}/>
+  <path d="M-80 170 q16 20 0 40 M80 170 q-16 20 0 40 M0 220 q14 20 0 40" stroke="${FUR2}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+}
+function hatBack(c){
+  if(c.kind==='sneg') return `<path d="M-170 40 Q-196 -170 0 -182 Q196 -170 170 40 L178 210 Q150 250 120 220 L-120 220 Q-150 250 -178 210Z" fill="${c.hairC}" ${st}/>`;
+  if(c.kind==='ded') return `<ellipse cx="-142" cy="40" rx="40" ry="62" fill="${FUR}" ${st}/><ellipse cx="142" cy="40" rx="40" ry="62" fill="${FUR}" ${st}/>`;
+  return '';
+}
+function hatFront(c){
+  if(c.kind==='ded') return `<path d="M-158 -60 Q-150 -232 0 -240 Q150 -232 158 -60Z" fill="${c.hood}" ${st}/>
+   <path d="M-60 -200 Q-10 -226 50 -214" stroke="#fff" stroke-opacity=".3" stroke-width="10" fill="none" stroke-linecap="round"/>
+   <rect x="-176" y="-112" width="352" height="74" rx="37" fill="${FUR}" ${st}/>
+   ${[-120,-60,0,60,120].map(x=>`<circle cx="${x}" cy="-76" r="7" fill="${FUR2}"/>`).join('')}
+   <g transform="translate(0 -176)">${flake(26,'#BFE6FF')}</g>`;
+  if(c.kind==='sneg') return `<path d="M-150 -20 Q-150 -160 0 -166 Q150 -160 152 -20 Q130 -96 50 -108 Q-30 -60 -150 -20Z" fill="${c.hairC}" ${st}/>
+   <path d="M-40 -150 Q10 -158 60 -146" stroke="#fff" stroke-opacity=".25" stroke-width="8" fill="none" stroke-linecap="round"/>
+   <path d="M-168 -92 Q-160 -330 0 -340 Q160 -330 168 -92Z" fill="${c.hood}" ${st}/>
+   <path d="M-120 -130 Q-110 -290 0 -298 Q110 -290 120 -130" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="2 22" stroke-linecap="round"/>
+   <g transform="translate(0 -230)">${flake(40,'#fff')}</g>
+   <rect x="-178" y="-128" width="356" height="56" rx="28" fill="${FUR}" ${st}/>
+   ${[-130,-65,0,65,130].map(x=>`<circle cx="${x}" cy="-100" r="6" fill="${FUR2}"/>`).join('')}`;
+  return '';
+}
+function braid(c){
+  // коса через плечо с жёлтой резинкой (как хвостик в оригинале)
+  let s='';for(let k=0;k<6;k++){const y=120+k*52, x=176-k*8;s+=`<ellipse cx="${x}" cy="${y}" rx="${34-k*2}" ry="32" fill="${c.hairC}" ${st}/>`;}
+  return s+`<circle cx="134" cy="420" r="16" fill="#FFD23F" ${st}/><path d="M134 434 q-14 30 -4 56 M134 434 q14 30 4 56" stroke="${INK}" stroke-width="6" fill="${c.hairC}"/>`;
+}
+function flake(r,col){
+  let s='';for(let a=0;a<6;a++){const an=a*60;s+=`<g transform="rotate(${an})"><line x1="0" y1="0" x2="0" y2="${-r}" stroke="${col}" stroke-width="${r/5}" stroke-linecap="round"/><path d="M${-r*0.28} ${-r*0.72} L0 ${-r*0.5} L${r*0.28} ${-r*0.72}" stroke="${col}" stroke-width="${r/7}" fill="none" stroke-linecap="round"/></g>`;}
+  return s;
+}
+function armPath(c,side,pose){
+  const sx=side*92, sy=250;
+  let pts;
+  if(pose==='down') pts=[[sx,sy],[side*140,380],[side*95,470]];
+  else if(pose==='up') pts=[[sx,sy],[side*200,250],[side*230,110]];
+  else if(pose==='chest') pts=[[sx,sy],[side*150,400],[side*40,370]];
+  else if(pose==='chin') pts=[[sx,sy],[side*150,330],[side*60,150]];
+  else if(pose==='hip') pts=[[sx,sy],[side*190,350],[side*120,440]];
+  else if(pose==='point') pts=[[sx,sy],[side*220,300],[side*330,250]];
+  const d=`M${pts[0][0]} ${pts[0][1]} Q${pts[1][0]} ${pts[1][1]} ${pts[2][0]} ${pts[2][1]}`;
+  const [ex,ey]=pts[2],[mx,my]=pts[1];const dx=ex-mx,dy=ey-my,dl=Math.hypot(dx,dy)||1;
+  const cx=ex-dx/dl*26,cy=ey-dy/dl*26;
+  return `<path d="${d}" stroke="${INK}" stroke-width="66" fill="none" stroke-linecap="round"/><path d="${d}" stroke="${c.hood}" stroke-width="54" fill="none" stroke-linecap="round"/>
+  <circle cx="${cx}" cy="${cy}" r="36" fill="${c.trim}" ${st}/>
+  <circle cx="${ex}" cy="${ey}" r="30" fill="${c.kind==='ded'?'#E2343F':SK}" ${st}/>`;
+}
+function staff(){
+  return `<g><line x1="150" y1="30" x2="150" y2="740" stroke="${INK}" stroke-width="26" stroke-linecap="round"/><line x1="150" y1="30" x2="150" y2="740" stroke="#D7DEE8" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 140 l0 300" stroke="#fff" stroke-opacity=".6" stroke-width="5"/>
+  <g transform="translate(150 10)"><circle r="44" fill="#BFE6FF" fill-opacity=".5" ${st}/>${flake(36,'#fff')}<circle r="9" fill="#BFE6FF" ${st}/></g></g>`;
+}
+function person(c,x,y,sc,e={},props=''){
+  const L=e.armL||'down',R=e.armR||'down';
+  let s=`<g transform="translate(${x} ${y}) scale(${sc})">`;
+  s+=`<ellipse cx="0" cy="8" rx="190" ry="26" fill="#000" opacity=".10"/>`;
+  s+=`<g transform="translate(0 -760)">`;
+  if(c.kind==='ded' && R==='down') s+=staff();
+  // ноги
+  s+=`<rect x="-74" y="560" width="60" height="170" rx="10" fill="${c.pants}" ${st}/><rect x="14" y="560" width="60" height="170" rx="10" fill="${c.pants}" ${st}/>`;
+  s+=`<ellipse cx="-50" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/><ellipse cx="50" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/>`;
+  if(c.kind==='sneg') s+=`<g transform="translate(0 40)">${braidBack(c)}</g>`;
+  // шуба
+  s+=`<path d="M-118 250 Q-120 220 -80 214 L80 214 Q120 220 118 250 L150 610 Q0 632 -150 610 Z" fill="${c.hood}" ${st}/>`;
+  s+=`<path d="M-24 222 L24 222 L26 616 L-26 616Z" fill="${c.trim}" ${st}/>`;
+  s+=`<path d="M-160 600 Q0 628 160 600 L162 646 Q0 676 -162 646Z" fill="${c.trim}" ${st}/>`;
+  [[-90,330],[90,330],[-100,500],[100,500],[-60,420],[60,560]].forEach(([fx,fy],k)=>s+=`<g transform="translate(${fx} ${fy}) rotate(${k*17})" opacity=".85">${flake(14,c.kind==='ded'?'#FFE3A0':'#fff')}</g>`);
+  s+=`<rect x="-132" y="410" width="264" height="30" rx="12" fill="${c.belt}" ${st}/>`;
+  s+=`<path d="M-90 216 Q0 262 90 216 L84 196 Q0 238 -84 196Z" fill="${c.trim}" ${st}/>`;
+  s+=armPath(c,-1,L)+armPath(c,1,R);
+  s+=props;
+  // голова
+  s+=`<g transform="translate(0 40)">`;
+  s+=hatBack(c);
+  s+=`<ellipse cx="-150" cy="10" rx="26" ry="36" fill="${SK}" ${st}/><ellipse cx="150" cy="10" rx="26" ry="36" fill="${SK}" ${st}/>`;
+  s+=`<circle cx="0" cy="0" r="152" fill="${SK}" ${st}/>`;
+  if(c.kind==='ded') s+=`<ellipse cx="-142" cy="40" rx="30" ry="50" fill="${FUR}" ${st}/><ellipse cx="142" cy="40" rx="30" ry="50" fill="${FUR}" ${st}/>`;
+  s+=face(e,c)+hatFront(c);
+  if(c.kind==='sneg') s+=braid(c);
+  s+=`</g></g></g>`;
+  return s;
+}
+function braidBack(c){return '';}
+function card(x,y,w,head,headC,val,sub){
+  const fs=Math.min(68,Math.floor((w-40)/(val.length*0.74)));
+  return `<g transform="translate(${x} ${y})"><rect x="4" y="8" width="${w}" height="210" rx="26" fill="#000" opacity=".12"/>
+  <rect width="${w}" height="210" rx="26" fill="#fff" stroke="${INK}" stroke-width="5"/>
+  <path d="M0 26 Q0 0 26 0 H${w-26} Q${w} 0 ${w} 26 V62 H0Z" fill="${headC}"/>
+  <text x="26" y="44" font-family="Montserrat" font-weight="900" font-size="30" fill="#fff">${head}</text>
+  <text x="${w-22}" y="44" text-anchor="end" font-family="Montserrat" font-weight="800" font-size="20" fill="#fff" opacity=".9">${sub}</text>
+  <text x="${w/2}" y="${150-(68-fs)*0.35}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="${fs}" fill="${INK}">${val}</text></g>`;
+}
+function plaque(small,big,warn){
+  const w=Math.max(420,big.length*64+small.length*25+120);
+  return `<g transform="translate(540 214)"><line x1="${-w/2+70}" y1="-40" x2="${-w/2+70}" y2="10" stroke="#9AA3B5" stroke-width="8"/><line x1="${w/2-70}" y1="-40" x2="${w/2-70}" y2="10" stroke="#9AA3B5" stroke-width="8"/>
+  <circle cx="${-w/2+70}" cy="-42" r="9" fill="#C8CFDA" stroke="${INK}" stroke-width="3"/><circle cx="${w/2-70}" cy="-42" r="9" fill="#C8CFDA" stroke="${INK}" stroke-width="3"/>
+  <rect x="${-w/2}" y="6" width="${w}" height="124" rx="18" fill="#000" opacity=".15" transform="translate(4 6)"/><rect x="${-w/2}" y="0" width="${w}" height="124" rx="18" fill="#25233A"/>
+  <text x="0" y="86" text-anchor="middle" font-family="Montserrat" font-weight="900"><tspan font-size="36" fill="#FFD23F">${small}</tspan><tspan font-size="80" fill="${warn?'#FF5A5A':'#fff'}" dx="18">${big}</tspan></text></g>`;
+}
+function popup(y,l1,l2,c2){
+  return `<g transform="translate(540 ${y})"><rect x="-370" y="8" width="740" height="150" rx="24" fill="#000" opacity=".12"/><rect x="-370" y="0" width="740" height="150" rx="24" fill="#fff" stroke="${INK}" stroke-width="5"/>
+  <text y="62" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" fill="${INK}">${l1}</text>
+  <text y="116" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="32" fill="${c2||'#E2553A'}">${l2}</text></g>`;
+}
+function sacks(){
+  // три мешка Деда Мороза: акции, облигации, кэш
+  const one=(x,col,lab)=>`<g transform="translate(${x} 0)"><path d="M-70 0 Q-96 -120 -40 -150 L-30 -176 L30 -176 L40 -150 Q96 -120 70 0Z" fill="${col}" ${st}/><path d="M-36 -160 L36 -160" stroke="#F2C14E" stroke-width="12" stroke-linecap="round"/>
+   <text y="-58" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="26" fill="#fff" stroke="${INK}" stroke-width="6" paint-order="stroke">${lab}</text></g>`;
+  return one(-160,'#B5835A','АКЦИИ')+one(0,'#8E6A4A','ОБЛИГ.')+one(160,'#A3774F','КЭШ');
+}
+
+const D=__D__;
+const LINES=__LINES__;
+
+const CAM={wide:[1,0,0],R:[1.6,480-1.6*340,-360],G:[1.6,600-1.6*740,-360],two:[1.35,540-1.35*540,-150]};
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+function lineAt(t){let k=0;for(let i=0;i<D.lines.length;i++){if(t>=D.lines[i].s-0.18)k=i;}return k;}
+function capChunks(L){const w=L.txt.split(' ');const ch=[];let cur=[];
+ w.forEach(x=>{const len=cur.join(' ').length;if(cur.length&&len+x.length>16){ch.push(cur);cur=[]}cur.push(x)});if(cur.length)ch.push(cur);return ch;}
+function captionAt(i,t){
+ const L=LINES[i],T=D.lines[i];const ch=capChunks(L);const tot=L.txt.length;let acc=0,k=0;
+ const p=(t-T.s)/(T.e-T.s);
+ for(let j=0;j<ch.length;j++){const l=ch[j].join(' ').length+1;if(p*tot>=acc)k=j;acc+=l;}
+ const words=ch[k];const age=t-(T.s+(T.e-T.s)*(ch.slice(0,k).reduce((a,c)=>a+c.join(' ').length+1,0)/tot));
+ const sc=1+0.12*(1-ease(age/0.12));
+ let lines=[[]],len=0;words.forEach(x=>{if(len+x.length>14&&lines[lines.length-1].length){lines.push([]);len=0}lines[lines.length-1].push(x);len+=x.length+1});
+ const Y=1520;
+ let s=`<g transform="translate(540 ${Y}) scale(${sc}) translate(-540 ${-Y})">`;
+ lines.forEach((ln,r)=>{const sp=ln.map(x=>L.hl.includes(x)?`<tspan fill="#FFD23F">${x}</tspan>`:`<tspan fill="#fff">${x}</tspan>`).join(' ');
+  s+=`<text x="540" y="${Y+r*80}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="68" stroke="${INK}" stroke-width="16" stroke-linejoin="round" paint-order="stroke">${sp}</text>`});
+ return s+'</g>';
+}
+function exprFor(c,i,t,f){
+ const L=LINES[i];const e=Object.assign({},L[c]||{look:'side'});
+ const speaking=D.lines[i].who===c && t>=D.lines[i].s && t<=D.lines[i].e;
+ const env=D.env[f]||0;
+ if(speaking) e.mouth = env>0.28?'talk':(e.idle==='o'?'o':'smile');
+ else e.mouth = e.idle||e.mouth||'flat';
+ if(!speaking && !L[c]) e.look = D.lines[i].who===c?'n':(c==='R'?'side':'left');
+ const ph=(t+(c==='R'?0:1.7))%3.4; if(ph<0.12) e.lid=1;
+ return e;
+}
+function cardsFor(c){
+ if(c==='days') return card(90,370,430,'ДЕКАБРЬ','#E2343F','5 дней','последние')+card(560,370,430,'ЯНВАРЬ','#2E7BE6','2 дня','первые');
+ if(c==='odds') return card(90,370,430,'РОСТ','#22B573','78 из 100','S&P 500')+card(560,370,430,'С ГОДА','#8A8FA3','1950','статистика');
+ if(c==='avg') return card(90,370,430,'В СРЕДНЕМ','#22B573','≈ +1%','за 7 дней')+card(560,370,430,'РОСТ','#22B573','78 из 100','S&P 500');
+ if(c==='y2008') return card(90,370,430,'2008','#E2553A','−38%','S&P 500 за год')+card(560,370,430,'РАЛЛИ','#8A8FA3','?','Санта придёт?');
+ if(c==='y2008b') return card(90,370,430,'РАЛЛИ','#22B573','+7%','за 7 дней')+card(560,370,430,'ГОД','#E2553A','−38%','всё равно');
+ if(c==='sacks') return card(90,370,430,'МЕШОК 1','#B5835A','АКЦИИ','рост')+card(560,370,430,'МЕШОК 2','#8E6A4A','ОБЛИГАЦИИ','доход');
+ return '';
+}
+function phase(i){return i<4?'q':i<10?'up':i<17?'down':'up';}
+function poster(ph){
+ const col={q:'#8A8FA3',up:'#22B573',down:'#E2553A'}[ph];
+ const pts={q:'20,120 70,100 120,110 170,90',up:'20,140 60,120 100,95 140,60 170,30',down:'20,40 50,30 80,110 120,125 170,135'}[ph];
+ const lab={q:'S&P 500',up:'S&P 500 ↑',down:'S&P 500 ↓'}[ph];
+ return `<g transform="translate(70 640)"><rect x="6" y="10" width="200" height="230" rx="14" fill="#000" opacity=".08"/><rect width="200" height="230" rx="14" fill="#FFF8EF" stroke="#C99A6E" stroke-width="8"/>
+ <text x="100" y="44" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="24" fill="${col}">${lab}</text>
+ <g transform="translate(14 60)"><line x1="10" y1="150" x2="175" y2="150" stroke="#D9C2A8" stroke-width="3"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+}
+function windowWinter(t){
+ let b='';const xs=[0,28,50,84,110,140,168,196,220];const hs=[90,140,70,170,110,150,80,130,95];
+ xs.forEach((x,k)=>{b+=`<rect x="${x}" y="${230-hs[k]}" width="24" height="${hs[k]}" fill="#3B4A7A"/>`;for(let w=0;w<3;w++)if((k+w)%2)b+=`<rect x="${x+8}" y="${240-hs[k]+w*26}" width="8" height="10" fill="#FFD86B"/>`;});
+ let sn='';for(let k=0;k<14;k++){const x=(k*53)%230+12,y=((t*(30+k%4*10)+k*37)%250)+5;sn+=`<circle cx="${x+Math.sin(t*2+k)*6}" cy="${y}" r="${3+k%3}" fill="#fff"/>`;}
+ return `<g transform="translate(770 610)"><rect x="6" y="10" width="250" height="260" rx="16" fill="#000" opacity=".08"/>
+ <rect width="250" height="260" rx="16" fill="#C99A6E"/><rect x="12" y="12" width="226" height="236" rx="8" fill="#1E2A55"/>
+ <clipPath id="wc"><rect x="12" y="12" width="226" height="236" rx="8"/></clipPath><g clip-path="url(#wc)">
+ <circle cx="180" cy="70" r="26" fill="#FFF3C4"/>${b}<rect x="0" y="216" width="250" height="40" fill="#EAF4FF"/>${sn}</g>
+ <line x1="125" y1="12" x2="125" y2="248" stroke="#C99A6E" stroke-width="8"/><line x1="12" y1="130" x2="238" y2="130" stroke="#C99A6E" stroke-width="8"/>
+ <path d="M12 16 Q60 34 125 18 Q190 34 238 16" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></g>`;
+}
+function garland(t){
+ let s=`<path d="M-20 560 Q135 640 290 570 Q445 650 600 575 Q755 650 910 570 Q1010 620 1100 565" stroke="#2F6B45" stroke-width="7" fill="none"/>`;
+ const cols=['#FF5A5A','#FFD23F','#22B573','#2E7BE6','#FF8AD8'];
+ for(let k=0;k<17;k++){const x=k*68+10;const yy=572+Math.abs(Math.sin((x+40)/155*Math.PI))*55;const on=((Math.floor(t*3)+k)%3)!==0;
+  s+=`<g transform="translate(${x} ${yy}) rotate(${(k%2?12:-12)})"><rect x="-6" y="-6" width="12" height="10" fill="#555"/><ellipse cx="0" cy="16" rx="12" ry="18" fill="${cols[k%5]}" opacity="${on?1:.45}" stroke="${INK}" stroke-width="3"/>${on?`<circle cx="0" cy="16" r="26" fill="${cols[k%5]}" opacity=".18"/>`:''}</g>`;}
+ return s;
+}
+function gifts(){
+ const g=(x,w,h,c,r)=>`<g transform="translate(${x} 1478)"><rect x="${-w/2}" y="${-h}" width="${w}" height="${h}" rx="6" fill="${c}" ${st}/><rect x="-8" y="${-h}" width="16" height="${h}" fill="${r}"/><path d="M0 ${-h} q-30 -30 -40 0 q20 6 40 0 q30 -30 40 0 q-20 6 -40 0" fill="${r}" ${st}/></g>`;
+ return g(70,110,90,'#2E7BE6','#FFD23F')+g(170,80,60,'#22B573','#FF5A5A')+g(1000,120,100,'#FF5A5A','#FFFFFF')+g(900,70,56,'#FFD23F','#2E7BE6');
+}
+function coins(t){let s='';for(let k=0;k<10;k++){const x=(k*137)%1000+40, sp=18+(k%4)*7, y=1420-((t*sp+k*210)%1250), r=16+(k%3)*6;
+ if(k%2) s+=`<g transform="translate(${x} ${y}) rotate(${Math.sin(t+k)*20})" opacity=".22"><circle r="${r}" fill="#FFD23F" stroke="#C99A2E" stroke-width="3"/><text y="${r*0.38}" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="${r*1.1}" fill="#C99A2E">$</text></g>`;
+ else s+=`<g transform="translate(${x} ${y}) rotate(${t*20+k*30})" opacity=".35">${flake(r,'#FFFFFF')}</g>`;}return s;}
+function bg2(t,i){
+ return `<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1E2"/><stop offset="1" stop-color="#F9D9B8"/></linearGradient>
+ <linearGradient id="floor2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECC59D"/><stop offset="1" stop-color="#DDAE82"/></linearGradient>
+ <radialGradient id="vig2" cx=".5" cy=".42" r=".8"><stop offset=".65" stop-color="#7A4A22" stop-opacity="0"/><stop offset="1" stop-color="#7A4A22" stop-opacity=".18"/></radialGradient></defs>
+ <rect width="${W}" height="${H}" fill="url(#wall)"/>
+ <circle cx="${960+Math.sin(t*.3)*20}" cy="520" r="330" fill="#FDE2C6" opacity=".8"/><circle cx="${60+Math.cos(t*.25)*20}" cy="860" r="260" fill="#FDE2C6" opacity=".7"/>
+ ${coins(t)}`;
+}
+function floorAndDecor(t,i){
+ return `${garland(t)}${poster(phase(i))}${windowWinter(t)}
+ <rect x="0" y="1440" width="${W}" height="40" fill="#E9BE93"/><rect y="1476" width="${W}" height="${H-1476}" fill="url(#floor2)"/><rect y="1474" width="${W}" height="8" fill="#C99A6E"/>
+ ${[0,1,2,3,4,5].map(k=>`<line x1="${k*220-60}" y1="1482" x2="${k*220-260}" y2="1920" stroke="#C99A6E" stroke-opacity=".25" stroke-width="4"/>`).join('')}${gifts()}`;
+}
+function header(t,i){
+ const last=i>=LINES.length-1; const p=last?ease((t-D.lines[i].s-0.3)/0.35):0; const pulse=1+0.06*Math.sin(t*8);
+ let s=`<g transform="translate(44 44)">
+  <rect x="0" y="0" width="510" height="100" rx="50" fill="#000" opacity=".10" transform="translate(4 6)"/>
+  <rect x="0" y="0" width="510" height="100" rx="50" fill="#fff" stroke="${INK}" stroke-width="5"/>
+  <clipPath id="avc"><circle cx="50" cy="50" r="44"/></clipPath>
+  <image href="../../brand/avatar.jpg" x="6" y="6" width="88" height="88" clip-path="url(#avc)"/>
+  <circle cx="50" cy="50" r="44" fill="none" stroke="${INK}" stroke-width="4"/>
+  <text x="112" y="46" font-family="Montserrat" font-weight="900" font-size="36" fill="${INK}">Квантум Капитал</text>
+  <text x="112" y="78" font-family="Montserrat" font-weight="700" font-size="24" fill="#8A7A6A">@КвантумКапитал</text></g>`;
+ if(p>0) s+=`<g transform="translate(540 1780) scale(${p*pulse})" opacity="${p}"><rect x="-230" y="-48" width="460" height="96" rx="48" fill="#FF2D2D" stroke="${INK}" stroke-width="5"/>
+  <path d="M-180 -18 L-150 0 L-180 18Z" fill="#fff"/><text x="20" y="14" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" fill="#fff">ПОДПИШИСЬ</text></g>`;
+ return s;
+}
+function render(f){
+ const t=f/D.fps;const i=lineAt(t);const L=LINES[i];
+ const prev=i>0?LINES[i-1]:L;const ts=D.lines[i].s-0.18;const k=ease((t-ts)/0.32);
+ const c0=CAM[prev.shot],c1=CAM[L.shot];const cam=c0.map((v,j)=>v+(c1[j]-v)*k);
+ const ER=exprFor('R',i,t,f),EG=exprFor('G',i,t,f);
+ const bobR=(D.lines[i].who==='R')?Math.sin(t*9)*4*(D.env[f]||0):0, bobG=(D.lines[i].who==='G')?Math.sin(t*9)*4*(D.env[f]||0):0;
+ let ui='';
+ const popIn=ease((t-ts)/0.25);
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ if(L.plq) ui+=`<g opacity="${same(prev.plq,L.plq)?1:popIn}">${plaque(L.plq[0],L.plq[1],L.plq[2])}</g>`;
+ if(L.cards){ui+=`<g transform="translate(0 ${(1-popIn)*-20})" opacity="${prev.cards===L.cards?1:popIn}">${cardsFor(L.cards)}</g>`}
+ if(L.pop){const sm=prev.pop&&prev.pop[0]===L.pop[0];const s=sm?1:0.6+0.4*popIn+0.08*Math.sin(Math.min(1,(t-ts)/0.35)*Math.PI);
+   ui+=`<g transform="translate(540 495) scale(${s}) translate(-540 -455)" opacity="${sm?1:popIn}">${popup(420,L.pop[0],L.pop[1],L.pop[2])}</g>`}
+ const br=1+0.012*Math.sin(t*0.8); const dcam=1+(cam[0]-1)*0.55;
+ const decor=`<g transform="translate(${540-540*dcam+(cam[1]-(540-540*cam[0]))*0.5} ${cam[2]*0.55}) scale(${dcam})">${floorAndDecor(t,i)}</g>`;
+ const sk=L.sacks?`<g transform="translate(540 1500) scale(.9)">${sacks()}</g>`:'';
+ const world=`<g transform="translate(${cam[1]} ${cam[2]}) scale(${cam[0]})">${person(DED,340,1500+bobR,1,ER)}${person(SNEG,740,1500+bobG,1,EG)}</g>`;
+ document.getElementById('stage').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g transform="translate(540 960) scale(${br}) translate(-540 -960)">${bg2(t,i)}${decor}${world}${sk}</g><rect width="1080" height="1920" fill="url(#vig2)"/>${ui}${captionAt(i,t)}${header(t,i)}</svg>`;
+}
+render(0);
+</script></body></html>
