@@ -12,3 +12,11 @@
 - `kadry_na_odobrenie.png` — кадры на одобрение.
 
 Озвучка — ElevenLabs v3: Дед Мороз — VASKO (бархатный баритон), Снегурочка — Anna (тёплый бархатный).
+
+## Готово
+- `voice/ded.mp3`, `voice/sneg.mp3` — исходные дорожки ElevenLabs; `voice/lNN.wav` — нарезанные реплики.
+- `cut_eleven.py` — нарезка по пословным таймкодам ElevenLabs → `dialog.wav/mp3` (−14 LUFS) + `timings.json`.
+- `video/kvantum_novyi_god.mp4` — готовое видео 1080×1920, 30 fps, ~78 с.
+- `opisanie.md` — название, описание, хэштеги.
+
+Пересборка: `python cut_eleven.py && python build.py`, затем рендер кадров и ffmpeg (см. README канала).
