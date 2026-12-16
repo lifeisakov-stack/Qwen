@@ -108,13 +108,21 @@ function person(c,x,y,sc,e={},props=''){
   s+=`<rect x="-74" y="560" width="60" height="170" rx="10" fill="${c.pants}" ${st}/><rect x="14" y="560" width="60" height="170" rx="10" fill="${c.pants}" ${st}/>`;
   s+=`<ellipse cx="-50" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/><ellipse cx="50" cy="738" rx="58" ry="28" fill="${c.shoe}" ${st}/>`;
   if(c.kind==='sneg') s+=`<g transform="translate(0 40)">${braidBack(c)}</g>`;
-  // шуба
-  s+=`<path d="M-118 250 Q-120 220 -80 214 L80 214 Q120 220 118 250 L150 610 Q0 632 -150 610 Z" fill="${c.hood}" ${st}/>`;
-  s+=`<path d="M-24 222 L24 222 L26 616 L-26 616Z" fill="${c.trim}" ${st}/>`;
-  s+=`<path d="M-160 600 Q0 628 160 600 L162 646 Q0 676 -162 646Z" fill="${c.trim}" ${st}/>`;
-  [[-90,330],[90,330],[-100,500],[100,500],[-60,420],[60,560]].forEach(([fx,fy],k)=>s+=`<g transform="translate(${fx} ${fy}) rotate(${k*17})" opacity=".85">${flake(14,c.kind==='ded'?'#FFE3A0':'#fff')}</g>`);
-  s+=`<rect x="-132" y="410" width="264" height="30" rx="12" fill="${c.belt}" ${st}/>`;
-  s+=`<path d="M-90 216 Q0 262 90 216 L84 196 Q0 238 -84 196Z" fill="${c.trim}" ${st}/>`;
+  // шуба: мягкий силуэт — круглые плечи, талия, плавный клёш, пушистый мех
+  const coat=`M-82 210 Q-124 214 -130 258 Q-136 330 -114 404 Q-110 430 -118 470 Q-136 548 -164 604 Q-84 628 0 626 Q84 628 164 604 Q136 548 118 470 Q110 430 114 404 Q136 330 130 258 Q124 214 82 210 Z`;
+  s+=`<path d="${coat}" fill="${c.hood}" ${st}/>`;
+  // складки ткани и мягкий объём
+  s+=`<path d="M-70 250 Q-100 300 -96 380" stroke="#fff" stroke-opacity=".22" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+  s+=[[-84,470,-122,596],[84,470,122,596],[-46,486,-60,606],[46,486,60,606]].map(([x1,y1,x2,y2])=>`<path d="M${x1} ${y1} Q${(x1+x2)/2+(x1<0?6:-6)} ${(y1+y2)/2} ${x2} ${y2}" stroke="${c.hoodD}" stroke-opacity=".55" stroke-width="6" fill="none" stroke-linecap="round"/>`).join('');
+  // центральная меховая полоса — сужается к талии
+  s+=`<path d="M-24 222 Q-14 330 -18 420 Q-24 520 -32 618 L32 618 Q24 520 18 420 Q14 330 24 222 Z" fill="${c.trim}" ${st}/>`;
+  [[-90,330],[90,330],[-104,530],[104,530],[-62,560],[62,350]].forEach(([fx,fy],k)=>s+=`<g transform="translate(${fx} ${fy}) rotate(${k*17})" opacity=".85">${flake(14,c.kind==='ded'?'#FFE3A0':'#fff')}</g>`);
+  // пояс по изгибу талии
+  s+=`<path d="M-118 406 Q0 432 118 406 Q122 422 118 438 Q0 466 -118 438 Q-122 422 -118 406Z" fill="${c.belt}" ${st}/>`;
+  // пушистый подол: ряд кружков по дуге
+  s+=fluff(-170,612,170,612,26,24,c.trim);
+  // пушистый воротник
+  s+=fluff(-96,214,96,214,10,20,c.trim,-26);
   s+=armPath(c,-1,L)+armPath(c,1,R);
   s+=props;
   // голова
@@ -129,6 +137,13 @@ function person(c,x,y,sc,e={},props=''){
   return s;
 }
 function braidBack(c){return '';}
+function fluff(x1,y1,x2,y2,sag,r,col,dip){
+  // мех из перекрывающихся кружков вдоль кривой (sag — прогиб вниз, dip — подъём середины)
+  const n=Math.round(Math.abs(x2-x1)/(r*1.3));let a='',b='';
+  for(let k=0;k<=n;k++){const u=k/n,x=x1+(x2-x1)*u,y=y1+(y2-y1)*u+sag*4*u*(1-u)+(dip||0)*4*u*(1-u)*-1*-1;
+    const rr=r*(0.9+0.2*((k*37)%5)/4);a+=`<circle cx="${x}" cy="${y}" r="${rr+3}" fill="${INK}"/>`;b+=`<circle cx="${x}" cy="${y}" r="${rr}" fill="${col}"/>`;}
+  return a+b;
+}
 function card(x,y,w,head,headC,val,sub){
   const fs=Math.min(68,Math.floor((w-40)/(val.length*0.74)));
   return `<g transform="translate(${x} ${y})"><rect x="4" y="8" width="${w}" height="210" rx="26" fill="#000" opacity=".12"/>
