@@ -9,6 +9,8 @@
 - `assemble_voice.py` — склейка реплик в один трек, тайминги, громкость −14 LUFS.
 - `video/characters_frames.html` — статичные кадры-раскадровка (персонажи, карточки).
 - `video/render_frames.py` — рендер кадров анимации через Chrome (`python render_frames.py START END /abs/path/anim.html`).
+- `video/stills_svg.js` + `video/stills_png.py` — кадры на одобрение без Chrome (Node + cairosvg).
+- `episodes/vklady/` — «Налог на вклады с 2027»: текст и кадры одобрены, озвучка ждёт.
 - `episodes/japan/` — готовый пример: `lines.json`, `timings.json`, `anim.html` (камера, рот по громкости, субтитры, шапка канала, кнопка «Подпишись»).
 
 ## Стандарт ролика
