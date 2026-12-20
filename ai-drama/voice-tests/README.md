@@ -1,5 +1,12 @@
 # ИИ-драма (CEO-история): пробы голосов ElevenLabs
 
+## Выбранный состав (20.12.2026)
+
+- Героиня-CEO: Bernadette - Warm, Confident — 2otYROpSb1JJz46llGht
+- Тихий герой: Matt - Natural, Restful, Gentle, Warm — PWJZIB053RxeJa0GQo0W
+- Бывший жених: Antonio - Deep, confident, charming — 9q9deeS9jAvkExj8rb2Q
+- Рассказчик: Jason - Warm American Storyteller — FmtiHEcHpocK7YiZwa46
+
 Модель: eleven_v4, по одной генерации на голос. Сделано 20.12.2026.
 
 | Файл | Роль | Голос | voice_id |
