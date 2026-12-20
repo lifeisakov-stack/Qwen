@@ -12,6 +12,7 @@ python tools/voice.py episodes/<тема> --only 5 6 7     # переозвуч�
 """
 import argparse
 import json
+import os
 from pathlib import Path
 
 import soundfile as sf
@@ -42,7 +43,7 @@ def main():
         m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map=dev, dtype=torch.bfloat16)
         prompt = m.create_voice_clone_prompt(a.clone, a.ref_text)
     else:
-        m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map=dev, dtype=torch.bfloat16)
+        m = Qwen3TTSModel.from_pretrained(os.environ.get("QWEN_TTS_CUSTOM", "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"), device_map=dev, dtype=torch.bfloat16)
 
     for i, s in enumerate(script["scenes"], 1):
         if a.only and i not in a.only:

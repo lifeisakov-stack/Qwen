@@ -1,0 +1,4 @@
+cartoon-doc/episodes/*/anim_preview/
+cartoon-doc/episodes/*/clips/
+cartoon-doc/episodes/*/frames/
+cartoon-doc/episodes/*/*.mp4
