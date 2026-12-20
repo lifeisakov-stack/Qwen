@@ -1,0 +1,956 @@
+[
+ {
+  "file": "images/scene_001.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sits alone at a small table in a cozy dim cafe, an empty chair opposite, a cup of tea in front of him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Встреча назначена на семь. А ты уже здесь.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_002.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round wall clock above a cafe counter showing a quarter to seven, warm tungsten light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В шесть сорок пять.",
+  "caption": "18:45"
+ },
+ {
+  "file": "images/scene_003.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looks toward the glass entrance door of the cafe, rain outside, nobody coming. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сидишь, смотришь на дверь — и снова думаешь: «Ну почему я опять пришёл раньше всех?»",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_004.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s hand holding a phone, the screen shows a chat bubble with a small clock icon. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Друзья опаздывают.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_005.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man in pajamas and one sock sitting on an unmade bed, typing on his phone, messy bedroom. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Коллеги пишут «уже выхожу», когда ещё даже не оделись.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_006.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: wide shot of an almost empty cafe, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) the only customer, chairs upside down on some tables. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А ты — снова один, снова первый.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_007.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed waiter in a long apron with a notepad leans toward the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch), who politely raises a hand. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Официант уже второй раз спрашивает, будешь ли ты что-нибудь заказывать, а ты отвечаешь: «Я жду».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_008.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) drawn small, a large round-headed woman in a blouse points at him with a raised eyebrow. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто-то скажет: «Тревожный».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_009.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two round-headed coworkers whisper and smirk behind the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch), who stands neatly near an office door. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто-то: «Зануда». Кто-то: «Ему просто нечего делать».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_010.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in profile, a soft beam of light from a high window falls on him in a dark room. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но психология видит в этой привычке совсем другое.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_011.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a vintage pocket watch lying open on an old wooden desk next to a notebook and fountain pen. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Привычка приходить заранее — это не мелочь.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_012.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: cutaway drawing of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s big round head, inside it neat brass clockwork gears turning. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это след того, как устроен твой ум.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_013.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) stands at a crossroads under a big street clock, people walking by in both directions. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Как ты относишься ко времени, к людям и к самому себе.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_014.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old faded family photograph on a shelf, a small round-headed child in it, dust in a beam of light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Иногда — след того, что ты пережил очень давно.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_015.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: six doors in a long dim corridor, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing at the start of it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сегодня — шесть черт людей, которые всегда приходят раньше.",
+  "caption": "6 ЧЕРТ"
+ },
+ {
+  "file": "images/scene_016.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking into a mirror, his reflection looks slightly sadder than him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Некоторые из них тебе польстят. Некоторые — заденут.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_017.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone under a single street lamp on an empty night street, checking his watch, rain. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И обязательно досмотри до конца: шестая черта объясняет, почему таким людям так часто бывает одиноко.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_018.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) stands in his apartment hallway at night, looking at his watch. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Такой человек начинает свою встречу задолго до неё.",
+  "caption": "#1 НА ШАГ ВПЕРЕДИ"
+ },
+ {
+  "file": "images/scene_019.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a neat hallway at night: polished shoes side by side, a coat on a hook, keys and documents laid out on a small table. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не в момент выхода из дома — а накануне вечером.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_020.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in a sweater hangs a pressed shirt on the wardrobe door, a key bowl on a dresser nearby. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он уже знает, во что оденется. Знает, где лежат ключи.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_021.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a desk with a paper city map, a dotted path drawn from a house to an office building, a lamp glowing. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он посмотрел маршрут и мысленно прошёл его — от подъезда до нужной двери.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_022.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a hand-drawn floor plan of an office building pinned to a cork board, one door circled in red ink. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Иногда он даже знает, на каком этаже кабинет и с какой стороны вход.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_023.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a vintage anatomy-style drawing of a brain on a chalkboard in an old lecture hall. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Психологи давно заметили одну странную особенность человеческого мозга.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_024.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man confidently holds up a tiny hourglass while a giant hourglass looms behind him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Мы почти всегда недооцениваем, сколько времени займёт любое дело. Даже если делали его сто раз.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_025.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old typewriter page and a stack of research papers on a professor's desk, warm lamp light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это явление так и назвали — «ошибка планирования».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_026.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two round-headed professors in tweed jackets talking at a blackboard full of diagrams, 1970s university office. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Его описали психологи Даниэль Канеман и Амос Тверски.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_027.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a relaxed round-headed man in a hoodie lying on a sofa, a phone with a map on his chest. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Обычный человек рассуждает так: «До офиса двадцать минут. Выйду за двадцать минут».",
+  "caption": "20 МИНУТ"
+ },
+ {
+  "file": "images/scene_028.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a dreamy idealized city street where every traffic light is green and an elevator stands open, soft glow. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И строит план по самому лучшему сценарию — где все светофоры зелёные, а лифт ждёт на первом этаже.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_029.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing at the edge of an open trapdoor in a floor, calmly stepping around it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А человек, который приходит заранее, как будто знает об этой ловушке.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_030.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) thinking, chin on hand, at the window at dawn. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он задаёт себе другой вопрос.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_031.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking at a wall of small sketches: a broken train, rain cloud, lost taxi, spilled coffee. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не «за сколько я доеду», а «что может пойти не так?».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_032.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a crowded metro platform, a dark tunnel with a stopped train, heavy rain visible through the station entrance. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Застрял поезд? Пошёл дождь?",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_033.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed taxi driver scratching his head over a paper map; a coffee stain on a white shirt. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Таксист заблудился? Кофе пролился на рубашку?",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_034.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man running in panic through a station, papers flying out of his bag. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для большинства это маленькая катастрофа, после которой весь день идёт наперекосяк.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_035.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing calmly on the same platform with a book, glancing at his watch, completely relaxed. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для него — просто строчка в плане, которую он уже учёл.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_036.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a kitchen table neatly sorting envelopes into a folder, a calendar on the wall. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И это касается не только встреч. Такие люди заранее оплачивают счета.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_037.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) carrying a wrapped gift box past a shop window; a finished folder on an office desk. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Заранее покупают подарки. Сдают проекты за день до срока.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_038.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a city crowd walking left to right, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) half a step ahead of everyone. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Их жизнь как будто сдвинута на полшага вперёд относительно жизни остальных.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_039.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a hilltop at sunrise looking far over a misty city. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это не страх. Это привычка смотреть чуть дальше, чем смотрят другие.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_040.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing calm in the middle of a chaotic station hall, departure board full of delays, his scarf flowing like a cape. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И, честно говоря, в мире, где всё постоянно ломается и опаздывает, это почти суперсила.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_041.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) by a large old clock on a city square, adjusting his collar. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Спроси такого человека, почему он не может опоздать хотя бы на пять минут.",
+  "caption": "#2 ВРЕМЯ — ЭТО УВАЖЕНИЕ"
+ },
+ {
+  "file": "images/scene_042.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a group of round-headed friends laughing and strolling slowly past a clock tower, not looking at it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ну что такого, все же опаздывают.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_043.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shrugs with a shy smile, hands slightly raised. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Скорее всего, он пожмёт плечами и ответит: «Мне неудобно. Меня же ждут».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_044.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old wooden bookshelf full of worn books and a pair of brass balance scales. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "За этой простой фразой стоит целая система ценностей.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_045.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a large hourglass where small glowing hearts fall instead of sand, dark background. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для него время другого человека — это не абстракция. Это часть чужой жизни.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_046.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old calendar with pages blowing away in the wind down an empty street. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Та часть, которую уже нельзя вернуть.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_047.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man in a hoodie sneakily grabbing a glowing hourglass from a shelf. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Опоздать — значит взять эту часть без спроса.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_048.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone in a cafe, an empty chair opposite, he glances at his watch with a tired face. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Поэтому он так болезненно реагирует, когда опаздывают к нему.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_049.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed friend arrives late, casually waving, a coffee cup in hand. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Со стороны это выглядит как придирка: «Ну подумаешь, десять минут».",
+  "caption": "10 МИНУТ"
+ },
+ {
+  "file": "images/scene_050.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s wristwatch, the second hand moving. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но дело не в десяти минутах.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_051.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) drawn very small in a huge empty waiting hall with rows of chairs. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Дело в ощущении, которое остаётся внутри: «Значит, я не так уж важен. Значит, меня можно подождать».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_052.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: five large old brass keys hanging on hooks on a dark wooden wall, one key glowing. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В психологии есть модель, которую называют «Большой пятёркой».",
+  "caption": "БОЛЬШАЯ ПЯТЁРКА"
+ },
+ {
+  "file": "images/scene_053.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a vintage university library with tall shelves, round-headed scholars reading at long tables. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это пять базовых черт личности, которые учёные изучают уже несколько десятилетий.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_054.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) carefully placing a final book on a perfectly organized shelf. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Одна из них — добросовестность.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_055.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shaking hands firmly with a round-headed colleague over a signed paper. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Люди с высокой добросовестностью держат слово. Доводят дела до конца.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_056.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) picking up a small piece of litter from an office floor while others walk past. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Чувствуют ответственность даже за мелочи, о которых другие давно забыли.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_057.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) arriving at a meeting room door exactly as the clock above strikes the hour. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И пунктуальность — одно из самых заметных её проявлений. Её видно сразу, с первой встречи.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_058.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s calm face with a tiny knowing smile. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И вот что интересно.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_059.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a late friend apologizing breathlessly, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) simply nods calmly. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Такие люди почти никогда не устраивают сцен из-за опозданий. Не читают нотаций.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_060.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) writing quietly in a small leather notebook by a window. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не требуют того же от других вслух. Они просто молча запоминают.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_061.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a row of round-headed people; above a few of them a small warm lamp glows. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто пришёл вовремя. Кто предупредил заранее.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_062.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man strolling in late with headphones on, chewing gum, an hour past the clock. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто опоздал на час и даже не извинился.",
+  "caption": "1 ЧАС"
+ },
+ {
+  "file": "images/scene_063.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) laughing at a dinner table with two close friends, warm light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И со временем подпускают ближе именно тех, кто бережёт их время.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_064.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) quietly closing a door, a thoughtful calm face. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не потому что обиделись. А потому что сделали вывод.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_065.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a series of benches in rain, snow and sun, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waiting on each of them. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Если ты когда-нибудь замечал, что такой человек стал чуть холоднее к тебе — вспомни, сколько раз он тебя ждал.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_066.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in a dark room lit by one small desk lamp. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Теперь о том, о чём обычно молчат.",
+  "caption": "#3 КОНТРОЛЬ = ПОКОЙ"
+ },
+ {
+  "file": "images/scene_067.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sipping tea in a tidy room where everything is arranged on shelves, peaceful. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для многих людей, которые приходят заранее, ранний приход — это не только вежливость. Это способ успокоиться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_068.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man jolting awake in bed, an alarm clock flying off the nightstand. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Представь утро. Ты проспал.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_069.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the same man running out of a building with one shoe untied and his coat half on, keys flying. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Хватаешь первую попавшуюся одежду, не можешь найти ключи, бежишь к остановке.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_070.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of a sweaty hand pulling back a sleeve to check a wristwatch on a bus. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Смотришь на часы каждые тридцать секунд.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_071.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man squeezed in a crowded bus, giant ticking clocks floating around his head. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сердце стучит, ладони потеют, а в голове крутится одна мысль: «Успею или нет? Успею или нет?»",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_072.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a relaxed round-headed man yawning in a bus, earbuds in, totally unbothered. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для кого-то это обычное утро. Неприятное, но терпимое.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_073.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) hunched in a chaotic room, papers flying, phones ringing, huge clocks ticking around him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А для этого человека — настоящая пытка.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_074.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting at an office desk, staring blankly at a cold coffee, shoulders tense. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "После такого утра он ещё полдня не может прийти в себя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_075.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a giant question mark looming like a storm cloud over a small round-headed figure. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Психологи описывают это как непереносимость неопределённости.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_076.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing in front of a long foggy road that disappears into mist. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Есть люди, которым тяжелее других даётся ситуация «я не знаю, чем всё закончится».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_077.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) covering his ears, wavy sound lines swirling around his head. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Неизвестность для них — как гул в ушах, который не даёт думать.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_078.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) switching off an old radio on a shelf, silence. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И самый простой способ этот гул выключить — убрать неопределённость заранее.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_079.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a hand closing a window before a storm reaches it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не дать ей даже появиться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_080.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) arriving at the entrance of a grand old building, early morning, nobody else around. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он пришёл. Он на месте.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_081.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) exhales deeply, eyes closed, in front of the building. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Больше ничего не может пойти не так.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_082.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting on a bench in a quiet lobby, morning sun through tall windows. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И вот в эти десять–пятнадцать минут ожидания он наконец чувствует то, чего ему не хватало всё утро.",
+  "caption": "10–15 МИНУТ"
+ },
+ {
+  "file": "images/scene_083.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) with a peaceful face, sunlight on his round head. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Покой.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_084.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) leaning back on the bench, shoulders relaxed, steam rising from a cup. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Плечи опускаются. Дыхание выравнивается.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_085.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a paper coffee cup and looking out of a big window at the waking city. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Можно спокойно выпить кофе и подумать.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_086.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting next to a small fuzzy grey cloud creature on a bench, both calm. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это не слабость. Это способ договориться со своей тревогой.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_087.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) handing the small grey cloud creature a tiny glowing lantern. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не подавить её, не стыдиться её — а дать ей то, что она просит: уверенность.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_088.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking at his reflection in a shop window, the reflection gives him a reassuring nod. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Если ты узнал в этом себя — просто знай: ты не странный.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_089.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding the leash of a small clock-shaped dog that walks calmly beside him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ты нашёл свой способ заботиться о себе. Главное — чтобы этот способ служил тебе, а не управлял тобой.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_090.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing alone in an empty conference hall with rows of chairs. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "У того, кто приходит раньше, есть преимущество, о котором мало кто задумывается.",
+  "caption": "#4 ОН ВИДИТ БОЛЬШЕ"
+ },
+ {
+  "file": "images/scene_091.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking slowly between empty chairs, looking around attentively. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он видит место до того, как туда придут все остальные.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_092.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a quiet empty hall in soft morning light, dust floating in sunbeams. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Видит его настоящим — без суеты, без шума, без масок.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_093.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up details: a comfortable chair by the window, a wall socket, a green exit sign drawn without letters. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Где удобнее сесть. Где розетка. Где выход.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_094.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a nervous round-headed young man in a suit shuffling papers by the door. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Кто из людей пришёл вторым — и как он нервничает, перебирая бумаги.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_095.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed manager in a grey suit at the reception desk, a serious face. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Какое настроение у человека, с которым сегодня будет важный разговор.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_096.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the manager frowning at his phone while a receptionist smiles politely. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Улыбается ли он секретарю или раздражённо смотрит в телефон.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_097.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a crowd of round-headed people bursting through the door, out of breath, ties crooked, bags open. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пока остальные влетают в последний момент — запыхавшиеся, рассеянные, с мыслями ещё в дороге…",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_098.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) seated facing the door with folded hands, calm and focused. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "…он уже успел осмотреться, собраться и прочитать обстановку.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_099.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a busy meeting, everyone chaotic, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) calm at the center of the table. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Именно поэтому такие люди часто кажутся спокойнее и увереннее.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_100.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s hands calmly resting on a notebook on the table. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не потому что им не страшно. А потому что у них было время привыкнуть.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_101.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in swim trunks slowly walking into a cold lake while another man jumps in with a big splash. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это как входить в холодную воду медленно, а не прыгать с разбега.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_102.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) floating peacefully in the lake under a pale morning sky. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Тело успевает приспособиться — и вода уже не кажется ледяной.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_103.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at the door of the meeting room shaking hands with arriving guests. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Есть и ещё одна деталь. Тот, кто пришёл первым, встречает остальных.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_104.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing like a host in a warmly lit room, guests entering from the cold dark corridor. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не он входит в чужое пространство — а другие входят в его.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_105.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a chessboard on a table, one piece already moved forward, morning light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это тонкое психологическое преимущество.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_106.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) comfortably leaning on a windowsill in the meeting room. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Человек, который уже освоился в комнате, ощущает себя увереннее.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_107.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a late round-headed man awkwardly standing in a doorway, everyone looking at him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А тот, кто вбегает в последнюю секунду, ещё несколько минут чувствует себя гостем.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_108.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing tall in the empty hall, a long shadow stretching across the floor. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Так что ранний приход — это не только про вежливость. Это ещё и про силу.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_109.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: silhouette of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) by a big window, the sun rising over the city. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Тихую, незаметную — но очень реальную.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_110.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone at dawn on an empty sports ground, stretching. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Самое интересное: такие люди приходят заранее даже туда, где их никто не ждёт.",
+  "caption": "#5 ДЕРЖИТ СЛОВО"
+ },
+ {
+  "file": "images/scene_111.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) jogging alone on a foggy running track at dawn. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "На тренировку, которую можно было пропустить.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_112.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting in an empty clinic waiting room with green walls, a closed doctor's door. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "К врачу, который всё равно примет с опозданием.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_113.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on an empty railway platform, the station clock far from departure time. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "На поезд, который уходит только через сорок минут.",
+  "caption": "40 МИНУТ"
+ },
+ {
+  "file": "images/scene_114.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting alone in a big empty cinema hall with the lights still on. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "В пустой кинозал, где ещё даже не выключили свет.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_115.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking into a bathroom mirror, his reflection looks back strict and calm. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Потому что их пунктуальность — не для других. Это договор с самим собой.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_116.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shaking hands with his own reflection through the mirror. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "«Я сказал — значит, сделаю». Даже если никто не узнает.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_117.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: cutaway of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s round head with a small steering wheel inside it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Психологи называют это внутренним локусом контроля.",
+  "caption": "ЛОКУС КОНТРОЛЯ"
+ },
+ {
+  "file": "images/scene_118.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) steering an old wooden boat through calm water. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Это ощущение, что твоя жизнь зависит прежде всего от тебя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_119.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a stormy sky, an angry boss figure, a falling dice and rain clouds drawn as small vignettes. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не от обстоятельств, не от начальника, не от погоды и не от везения.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_120.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a round-headed man shrugging and pointing at a traffic jam behind him. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Люди с внешним локусом контроля говорят: «Я опоздал, потому что были пробки».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_121.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) leaving home at dawn while the street is still empty. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Люди с внутренним говорят: «Я не учёл пробки». И в следующий раз просто выходят раньше.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_122.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing firm against strong wind on a bridge, scarf blowing. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Звучит строго. Но в этом есть огромная сила.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_123.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) laying a brick onto a low wall he is building. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Каждое маленькое сдержанное обещание — это кирпичик доверия к самому себе.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_124.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking up a staircase where each step is a small brick, morning light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Сегодня ты пришёл вовремя. Завтра сделал то, что собирался.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_125.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing proudly next to a finished small brick house. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Через месяц ты уже знаешь о себе главное: на меня можно положиться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_126.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at the foot of a big mountain, looking up with determination. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А человек, который доверяет себе, способен на большие вещи.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_127.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) opening a small shop door; studying with a notebook; walking on a long sunny road. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Начать бизнес. Выучить язык. Изменить жизнь.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_128.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a great brick tower made of thousands of small bricks rising into the clouds. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Потому что большие дела состоят из тех же маленьких обещаний.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_129.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) as a blacksmith hammering a small glowing piece of metal on an anvil. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пунктуальность — это не про часы. Это про характер, который выковывается в мелочах.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_130.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) working late alone under a lamp in a dark empty office. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Каждый день. Когда никто не смотрит.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_131.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) under an umbrella in the rain in front of a cinema, nobody around. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И вот последняя черта. Та, о которой я обещал рассказать.",
+  "caption": "#6 ИМ ОДИНОКО"
+ },
+ {
+  "file": "images/scene_132.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a long row of benches with the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waiting alone on one of them. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Люди, которые всегда приходят заранее, очень много ждут.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_133.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a cafe table with two empty chairs; at an office door alone. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ждут друзей. Ждут коллег.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_134.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a small bouquet of flowers at a railway station, looking at arriving people. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Ждут тех, кого любят.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_135.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s face, rain drops on the umbrella edge, a quiet sad look. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И в этих минутах ожидания есть особое чувство. Тихое. Немного горькое.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_136.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking toward a brightly lit window full of people, while he is still in the dark street. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Как будто ты всегда чуть-чуть один — даже когда собираешься к людям.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_137.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: an old school building in autumn, yellow leaves on the ground. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Иногда эта привычка родом из детства.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_138.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a small round-headed child with a big backpack standing alone at the school gate in the evening. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Из ситуаций, где на взрослых нельзя было положиться.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_139.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the same child tying his own shoelaces and checking a big old watch on his wrist. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Где ребёнок слишком рано понял: если хочешь, чтобы всё было хорошо, — рассчитывай только на себя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_140.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) as an adult walking out of the same school gate, confident. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Он вырос. Стал надёжным, собранным, ответственным.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_141.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a colleague handing the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) a ring of keys and a folder. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Тем, кому доверяют ключи и важные дела.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_142.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: cutaway of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s round head; inside it the small child stands at a school gate looking at a road. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но где-то внутри до сих пор живёт тот маленький человек, который стоит у школьных ворот и смотрит на дорогу.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_143.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: two round-headed friends laughing and pointing at a watch, one of them stopping himself. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Поэтому, если в твоей жизни есть такой человек — не смейся над его привычкой.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_144.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a friend hurrying toward the cinema where the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waits, arriving right on time. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Не говори «да что ты вечно так рано». Просто постарайся прийти вовремя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_145.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a wristwatch with a small glowing sector on the dial. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для тебя это пять минут.",
+  "caption": "5 МИНУТ"
+ },
+ {
+  "file": "images/scene_146.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) smiling warmly as his friend arrives, both under one umbrella. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Для него — знак: «Ты важен. На меня можно положиться».",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_147.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a small glowing gift box in his hands. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А если этот человек — ты, то помни: твоя надёжность — это дар.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_148.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing up from a bench and stepping away from it. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Но ты не обязан всё время ждать других.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_149.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) slowly strolling through a sunny park, not looking at his watch, birds flying. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Иногда можно позволить миру немного подождать тебя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_150.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a city street at sunrise, golden light. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Итак, люди, которые всегда приходят заранее.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_151.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) half a step ahead of a crowd; an hourglass with falling hearts. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Первое — они живут на шаг впереди. Второе — для них время — это уважение.",
+  "caption": "6 ЧЕРТ"
+ },
+ {
+  "file": "images/scene_152.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) calm on a bench with coffee; watching a meeting room from the doorway. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Третье — контроль даёт им покой. Четвёртое — они замечают то, что другие пропускают.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_153.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) building a brick wall; waiting alone under an umbrella. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пятое — они держат слово даже перед собой. И шестое — за их надёжностью часто прячется тихое одиночество.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_154.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) turns toward the viewer and looks straight at the camera, curious. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "А теперь напиши в комментариях: сколько из шести черт совпало с тобой? Одна, три, все шесть?",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_155.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) reading a long paper scroll of letters by a lamp. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Мне правда интересно — я читаю каждый комментарий.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_156.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a row of round-headed people waiting early at different places, each with a wristwatch. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "И если ты сам — тот самый человек, который всегда приходит первым, — поставь лайк.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_157.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a friend sitting down next to the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a bench right on time, both smiling. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Пусть хоть раз кто-то оказался рядом вовремя.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_158.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: a busy evening city street full of different round-headed people, warm lit windows. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "Подписывайся: впереди ещё много психологии обычных людей, которые на самом деле совсем не обычные.",
+  "caption": ""
+ },
+ {
+  "file": "images/scene_159.png",
+  "prompt": "Wide 16:9 cartoon illustration in a hand-inked editorial cartoon style. Characters are simple stick-figure people: a very large perfectly round head (mostly peach skin, sometimes brown, tan or grey), two small black dot eyes, no nose, an optional tiny mouth line, a small simple body wearing clothes (hoodie, suit, coat, apron) with thin black stick arms and legs and small round mitten hands, clean black ink outlines. Scene: the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking away along an empty night street under lamps, glancing at his watch with a small smile. The background is richly detailed and fully hand-drawn with fine ink linework and light crosshatching, worn and lived-in textures. Palette: muted, slightly desaturated tones (greys, teal, olive, warm tungsten yellow, brick red) with a subtle paper grain and soft cinematic lighting and gentle vignette. Eye-level documentary framing with lots of environmental detail, main subject readable at a glance. No text, no letters, no captions, no logos, no watermarks.",
+  "text": "До встречи. И приходи пораньше.",
+  "caption": ""
+ }
+]

@@ -1,0 +1,723 @@
+{
+ "title": "Психология людей, которые всегда приходят заранее | 6 черт",
+ "lang": "ru",
+ "voice": {
+  "engine": "qwen",
+  "speaker": "Ryan",
+  "instruct": "Calm, warm, slightly mysterious psychology narrator, medium-slow pace, gentle pauses."
+ },
+ "scenes": [
+  {
+   "t": "Встреча назначена на семь. А ты уже здесь.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sits alone at a small table in a cozy dim cafe, an empty chair opposite, a cup of tea in front of him",
+   "move": "in"
+  },
+  {
+   "t": "В шесть сорок пять.",
+   "img": "a round wall clock above a cafe counter showing a quarter to seven, warm tungsten light",
+   "cap": "18:45",
+   "move": "in"
+  },
+  {
+   "t": "Сидишь, смотришь на дверь — и снова думаешь: «Ну почему я опять пришёл раньше всех?»",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looks toward the glass entrance door of the cafe, rain outside, nobody coming"
+  },
+  {
+   "t": "Друзья опаздывают.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s hand holding a phone, the screen shows a chat bubble with a small clock icon",
+   "move": "in"
+  },
+  {
+   "t": "Коллеги пишут «уже выхожу», когда ещё даже не оделись.",
+   "img": "a round-headed man in pajamas and one sock sitting on an unmade bed, typing on his phone, messy bedroom"
+  },
+  {
+   "t": "А ты — снова один, снова первый.",
+   "img": "wide shot of an almost empty cafe, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) the only customer, chairs upside down on some tables"
+  },
+  {
+   "t": "Официант уже второй раз спрашивает, будешь ли ты что-нибудь заказывать, а ты отвечаешь: «Я жду».",
+   "img": "a round-headed waiter in a long apron with a notepad leans toward the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch), who politely raises a hand"
+  },
+  {
+   "t": "Кто-то скажет: «Тревожный».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) drawn small, a large round-headed woman in a blouse points at him with a raised eyebrow"
+  },
+  {
+   "t": "Кто-то: «Зануда». Кто-то: «Ему просто нечего делать».",
+   "img": "two round-headed coworkers whisper and smirk behind the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch), who stands neatly near an office door"
+  },
+  {
+   "t": "Но психология видит в этой привычке совсем другое.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in profile, a soft beam of light from a high window falls on him in a dark room",
+   "move": "in_up"
+  },
+  {
+   "t": "Привычка приходить заранее — это не мелочь.",
+   "img": "a vintage pocket watch lying open on an old wooden desk next to a notebook and fountain pen",
+   "move": "in"
+  },
+  {
+   "t": "Это след того, как устроен твой ум.",
+   "img": "cutaway drawing of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s big round head, inside it neat brass clockwork gears turning",
+   "move": "in"
+  },
+  {
+   "t": "Как ты относишься ко времени, к людям и к самому себе.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) stands at a crossroads under a big street clock, people walking by in both directions"
+  },
+  {
+   "t": "Иногда — след того, что ты пережил очень давно.",
+   "img": "an old faded family photograph on a shelf, a small round-headed child in it, dust in a beam of light",
+   "move": "in"
+  },
+  {
+   "t": "Сегодня — шесть черт людей, которые всегда приходят раньше.",
+   "img": "six doors in a long dim corridor, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing at the start of it",
+   "cap": "6 ЧЕРТ",
+   "move": "in"
+  },
+  {
+   "t": "Некоторые из них тебе польстят. Некоторые — заденут.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking into a mirror, his reflection looks slightly sadder than him"
+  },
+  {
+   "t": "И обязательно досмотри до конца: шестая черта объясняет, почему таким людям так часто бывает одиноко.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone under a single street lamp on an empty night street, checking his watch, rain",
+   "move": "in"
+  },
+  {
+   "t": "Такой человек начинает свою встречу задолго до неё.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) stands in his apartment hallway at night, looking at his watch",
+   "cap": "#1 НА ШАГ ВПЕРЕДИ",
+   "move": "in"
+  },
+  {
+   "t": "Не в момент выхода из дома — а накануне вечером.",
+   "img": "a neat hallway at night: polished shoes side by side, a coat on a hook, keys and documents laid out on a small table"
+  },
+  {
+   "t": "Он уже знает, во что оденется. Знает, где лежат ключи.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in a sweater hangs a pressed shirt on the wardrobe door, a key bowl on a dresser nearby"
+  },
+  {
+   "t": "Он посмотрел маршрут и мысленно прошёл его — от подъезда до нужной двери.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a desk with a paper city map, a dotted path drawn from a house to an office building, a lamp glowing",
+   "move": "pan_right"
+  },
+  {
+   "t": "Иногда он даже знает, на каком этаже кабинет и с какой стороны вход.",
+   "img": "a hand-drawn floor plan of an office building pinned to a cork board, one door circled in red ink",
+   "move": "in"
+  },
+  {
+   "t": "Психологи давно заметили одну странную особенность человеческого мозга.",
+   "img": "a vintage anatomy-style drawing of a brain on a chalkboard in an old lecture hall",
+   "move": "in"
+  },
+  {
+   "t": "Мы почти всегда недооцениваем, сколько времени займёт любое дело. Даже если делали его сто раз.",
+   "img": "a round-headed man confidently holds up a tiny hourglass while a giant hourglass looms behind him"
+  },
+  {
+   "t": "Это явление так и назвали — «ошибка планирования».",
+   "img": "an old typewriter page and a stack of research papers on a professor's desk, warm lamp light",
+   "move": "in"
+  },
+  {
+   "t": "Его описали психологи Даниэль Канеман и Амос Тверски.",
+   "img": "two round-headed professors in tweed jackets talking at a blackboard full of diagrams, 1970s university office"
+  },
+  {
+   "t": "Обычный человек рассуждает так: «До офиса двадцать минут. Выйду за двадцать минут».",
+   "img": "a relaxed round-headed man in a hoodie lying on a sofa, a phone with a map on his chest",
+   "cap": "20 МИНУТ",
+   "move": "in"
+  },
+  {
+   "t": "И строит план по самому лучшему сценарию — где все светофоры зелёные, а лифт ждёт на первом этаже.",
+   "img": "a dreamy idealized city street where every traffic light is green and an elevator stands open, soft glow"
+  },
+  {
+   "t": "А человек, который приходит заранее, как будто знает об этой ловушке.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing at the edge of an open trapdoor in a floor, calmly stepping around it"
+  },
+  {
+   "t": "Он задаёт себе другой вопрос.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) thinking, chin on hand, at the window at dawn",
+   "move": "in"
+  },
+  {
+   "t": "Не «за сколько я доеду», а «что может пойти не так?».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking at a wall of small sketches: a broken train, rain cloud, lost taxi, spilled coffee"
+  },
+  {
+   "t": "Застрял поезд? Пошёл дождь?",
+   "img": "a crowded metro platform, a dark tunnel with a stopped train, heavy rain visible through the station entrance"
+  },
+  {
+   "t": "Таксист заблудился? Кофе пролился на рубашку?",
+   "img": "a round-headed taxi driver scratching his head over a paper map; a coffee stain on a white shirt"
+  },
+  {
+   "t": "Для большинства это маленькая катастрофа, после которой весь день идёт наперекосяк.",
+   "img": "a round-headed man running in panic through a station, papers flying out of his bag"
+  },
+  {
+   "t": "Для него — просто строчка в плане, которую он уже учёл.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing calmly on the same platform with a book, glancing at his watch, completely relaxed"
+  },
+  {
+   "t": "И это касается не только встреч. Такие люди заранее оплачивают счета.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a kitchen table neatly sorting envelopes into a folder, a calendar on the wall"
+  },
+  {
+   "t": "Заранее покупают подарки. Сдают проекты за день до срока.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) carrying a wrapped gift box past a shop window; a finished folder on an office desk"
+  },
+  {
+   "t": "Их жизнь как будто сдвинута на полшага вперёд относительно жизни остальных.",
+   "img": "a city crowd walking left to right, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) half a step ahead of everyone",
+   "move": "pan_right"
+  },
+  {
+   "t": "Это не страх. Это привычка смотреть чуть дальше, чем смотрят другие.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a hilltop at sunrise looking far over a misty city",
+   "move": "out"
+  },
+  {
+   "t": "И, честно говоря, в мире, где всё постоянно ломается и опаздывает, это почти суперсила.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing calm in the middle of a chaotic station hall, departure board full of delays, his scarf flowing like a cape",
+   "move": "in_up"
+  },
+  {
+   "t": "Спроси такого человека, почему он не может опоздать хотя бы на пять минут.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) by a large old clock on a city square, adjusting his collar",
+   "cap": "#2 ВРЕМЯ — ЭТО УВАЖЕНИЕ",
+   "move": "in"
+  },
+  {
+   "t": "Ну что такого, все же опаздывают.",
+   "img": "a group of round-headed friends laughing and strolling slowly past a clock tower, not looking at it"
+  },
+  {
+   "t": "Скорее всего, он пожмёт плечами и ответит: «Мне неудобно. Меня же ждут».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shrugs with a shy smile, hands slightly raised"
+  },
+  {
+   "t": "За этой простой фразой стоит целая система ценностей.",
+   "img": "an old wooden bookshelf full of worn books and a pair of brass balance scales",
+   "move": "in"
+  },
+  {
+   "t": "Для него время другого человека — это не абстракция. Это часть чужой жизни.",
+   "img": "a large hourglass where small glowing hearts fall instead of sand, dark background",
+   "move": "in"
+  },
+  {
+   "t": "Та часть, которую уже нельзя вернуть.",
+   "img": "an old calendar with pages blowing away in the wind down an empty street"
+  },
+  {
+   "t": "Опоздать — значит взять эту часть без спроса.",
+   "img": "a round-headed man in a hoodie sneakily grabbing a glowing hourglass from a shelf"
+  },
+  {
+   "t": "Поэтому он так болезненно реагирует, когда опаздывают к нему.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone in a cafe, an empty chair opposite, he glances at his watch with a tired face"
+  },
+  {
+   "t": "Со стороны это выглядит как придирка: «Ну подумаешь, десять минут».",
+   "img": "a round-headed friend arrives late, casually waving, a coffee cup in hand",
+   "cap": "10 МИНУТ"
+  },
+  {
+   "t": "Но дело не в десяти минутах.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s wristwatch, the second hand moving",
+   "move": "in"
+  },
+  {
+   "t": "Дело в ощущении, которое остаётся внутри: «Значит, я не так уж важен. Значит, меня можно подождать».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) drawn very small in a huge empty waiting hall with rows of chairs",
+   "move": "out"
+  },
+  {
+   "t": "В психологии есть модель, которую называют «Большой пятёркой».",
+   "img": "five large old brass keys hanging on hooks on a dark wooden wall, one key glowing",
+   "cap": "БОЛЬШАЯ ПЯТЁРКА",
+   "move": "in"
+  },
+  {
+   "t": "Это пять базовых черт личности, которые учёные изучают уже несколько десятилетий.",
+   "img": "a vintage university library with tall shelves, round-headed scholars reading at long tables"
+  },
+  {
+   "t": "Одна из них — добросовестность.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) carefully placing a final book on a perfectly organized shelf",
+   "move": "in"
+  },
+  {
+   "t": "Люди с высокой добросовестностью держат слово. Доводят дела до конца.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shaking hands firmly with a round-headed colleague over a signed paper"
+  },
+  {
+   "t": "Чувствуют ответственность даже за мелочи, о которых другие давно забыли.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) picking up a small piece of litter from an office floor while others walk past"
+  },
+  {
+   "t": "И пунктуальность — одно из самых заметных её проявлений. Её видно сразу, с первой встречи.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) arriving at a meeting room door exactly as the clock above strikes the hour"
+  },
+  {
+   "t": "И вот что интересно.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s calm face with a tiny knowing smile",
+   "move": "in"
+  },
+  {
+   "t": "Такие люди почти никогда не устраивают сцен из-за опозданий. Не читают нотаций.",
+   "img": "a late friend apologizing breathlessly, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) simply nods calmly"
+  },
+  {
+   "t": "Не требуют того же от других вслух. Они просто молча запоминают.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) writing quietly in a small leather notebook by a window"
+  },
+  {
+   "t": "Кто пришёл вовремя. Кто предупредил заранее.",
+   "img": "a row of round-headed people; above a few of them a small warm lamp glows"
+  },
+  {
+   "t": "Кто опоздал на час и даже не извинился.",
+   "img": "a round-headed man strolling in late with headphones on, chewing gum, an hour past the clock",
+   "cap": "1 ЧАС"
+  },
+  {
+   "t": "И со временем подпускают ближе именно тех, кто бережёт их время.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) laughing at a dinner table with two close friends, warm light"
+  },
+  {
+   "t": "Не потому что обиделись. А потому что сделали вывод.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) quietly closing a door, a thoughtful calm face"
+  },
+  {
+   "t": "Если ты когда-нибудь замечал, что такой человек стал чуть холоднее к тебе — вспомни, сколько раз он тебя ждал.",
+   "img": "a series of benches in rain, snow and sun, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waiting on each of them",
+   "move": "pan_left"
+  },
+  {
+   "t": "Теперь о том, о чём обычно молчат.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in a dark room lit by one small desk lamp",
+   "cap": "#3 КОНТРОЛЬ = ПОКОЙ",
+   "move": "in"
+  },
+  {
+   "t": "Для многих людей, которые приходят заранее, ранний приход — это не только вежливость. Это способ успокоиться.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sipping tea in a tidy room where everything is arranged on shelves, peaceful"
+  },
+  {
+   "t": "Представь утро. Ты проспал.",
+   "img": "a round-headed man jolting awake in bed, an alarm clock flying off the nightstand"
+  },
+  {
+   "t": "Хватаешь первую попавшуюся одежду, не можешь найти ключи, бежишь к остановке.",
+   "img": "the same man running out of a building with one shoe untied and his coat half on, keys flying"
+  },
+  {
+   "t": "Смотришь на часы каждые тридцать секунд.",
+   "img": "close-up of a sweaty hand pulling back a sleeve to check a wristwatch on a bus",
+   "move": "in"
+  },
+  {
+   "t": "Сердце стучит, ладони потеют, а в голове крутится одна мысль: «Успею или нет? Успею или нет?»",
+   "img": "a round-headed man squeezed in a crowded bus, giant ticking clocks floating around his head"
+  },
+  {
+   "t": "Для кого-то это обычное утро. Неприятное, но терпимое.",
+   "img": "a relaxed round-headed man yawning in a bus, earbuds in, totally unbothered"
+  },
+  {
+   "t": "А для этого человека — настоящая пытка.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) hunched in a chaotic room, papers flying, phones ringing, huge clocks ticking around him"
+  },
+  {
+   "t": "После такого утра он ещё полдня не может прийти в себя.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting at an office desk, staring blankly at a cold coffee, shoulders tense"
+  },
+  {
+   "t": "Психологи описывают это как непереносимость неопределённости.",
+   "img": "a giant question mark looming like a storm cloud over a small round-headed figure",
+   "move": "in"
+  },
+  {
+   "t": "Есть люди, которым тяжелее других даётся ситуация «я не знаю, чем всё закончится».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing in front of a long foggy road that disappears into mist"
+  },
+  {
+   "t": "Неизвестность для них — как гул в ушах, который не даёт думать.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) covering his ears, wavy sound lines swirling around his head"
+  },
+  {
+   "t": "И самый простой способ этот гул выключить — убрать неопределённость заранее.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) switching off an old radio on a shelf, silence"
+  },
+  {
+   "t": "Не дать ей даже появиться.",
+   "img": "a hand closing a window before a storm reaches it"
+  },
+  {
+   "t": "Он пришёл. Он на месте.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) arriving at the entrance of a grand old building, early morning, nobody else around"
+  },
+  {
+   "t": "Больше ничего не может пойти не так.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) exhales deeply, eyes closed, in front of the building",
+   "move": "in"
+  },
+  {
+   "t": "И вот в эти десять–пятнадцать минут ожидания он наконец чувствует то, чего ему не хватало всё утро.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting on a bench in a quiet lobby, morning sun through tall windows",
+   "cap": "10–15 МИНУТ"
+  },
+  {
+   "t": "Покой.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) with a peaceful face, sunlight on his round head",
+   "move": "in"
+  },
+  {
+   "t": "Плечи опускаются. Дыхание выравнивается.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) leaning back on the bench, shoulders relaxed, steam rising from a cup"
+  },
+  {
+   "t": "Можно спокойно выпить кофе и подумать.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a paper coffee cup and looking out of a big window at the waking city"
+  },
+  {
+   "t": "Это не слабость. Это способ договориться со своей тревогой.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting next to a small fuzzy grey cloud creature on a bench, both calm"
+  },
+  {
+   "t": "Не подавить её, не стыдиться её — а дать ей то, что она просит: уверенность.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) handing the small grey cloud creature a tiny glowing lantern"
+  },
+  {
+   "t": "Если ты узнал в этом себя — просто знай: ты не странный.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking at his reflection in a shop window, the reflection gives him a reassuring nod"
+  },
+  {
+   "t": "Ты нашёл свой способ заботиться о себе. Главное — чтобы этот способ служил тебе, а не управлял тобой.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding the leash of a small clock-shaped dog that walks calmly beside him"
+  },
+  {
+   "t": "У того, кто приходит раньше, есть преимущество, о котором мало кто задумывается.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing alone in an empty conference hall with rows of chairs",
+   "cap": "#4 ОН ВИДИТ БОЛЬШЕ",
+   "move": "in"
+  },
+  {
+   "t": "Он видит место до того, как туда придут все остальные.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking slowly between empty chairs, looking around attentively",
+   "move": "pan_right"
+  },
+  {
+   "t": "Видит его настоящим — без суеты, без шума, без масок.",
+   "img": "a quiet empty hall in soft morning light, dust floating in sunbeams"
+  },
+  {
+   "t": "Где удобнее сесть. Где розетка. Где выход.",
+   "img": "close-up details: a comfortable chair by the window, a wall socket, a green exit sign drawn without letters"
+  },
+  {
+   "t": "Кто из людей пришёл вторым — и как он нервничает, перебирая бумаги.",
+   "img": "a nervous round-headed young man in a suit shuffling papers by the door"
+  },
+  {
+   "t": "Какое настроение у человека, с которым сегодня будет важный разговор.",
+   "img": "a round-headed manager in a grey suit at the reception desk, a serious face"
+  },
+  {
+   "t": "Улыбается ли он секретарю или раздражённо смотрит в телефон.",
+   "img": "the manager frowning at his phone while a receptionist smiles politely"
+  },
+  {
+   "t": "Пока остальные влетают в последний момент — запыхавшиеся, рассеянные, с мыслями ещё в дороге…",
+   "img": "a crowd of round-headed people bursting through the door, out of breath, ties crooked, bags open"
+  },
+  {
+   "t": "…он уже успел осмотреться, собраться и прочитать обстановку.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) seated facing the door with folded hands, calm and focused"
+  },
+  {
+   "t": "Именно поэтому такие люди часто кажутся спокойнее и увереннее.",
+   "img": "a busy meeting, everyone chaotic, the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) calm at the center of the table",
+   "move": "in"
+  },
+  {
+   "t": "Не потому что им не страшно. А потому что у них было время привыкнуть.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s hands calmly resting on a notebook on the table",
+   "move": "in"
+  },
+  {
+   "t": "Это как входить в холодную воду медленно, а не прыгать с разбега.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) in swim trunks slowly walking into a cold lake while another man jumps in with a big splash"
+  },
+  {
+   "t": "Тело успевает приспособиться — и вода уже не кажется ледяной.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) floating peacefully in the lake under a pale morning sky"
+  },
+  {
+   "t": "Есть и ещё одна деталь. Тот, кто пришёл первым, встречает остальных.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at the door of the meeting room shaking hands with arriving guests"
+  },
+  {
+   "t": "Не он входит в чужое пространство — а другие входят в его.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing like a host in a warmly lit room, guests entering from the cold dark corridor"
+  },
+  {
+   "t": "Это тонкое психологическое преимущество.",
+   "img": "a chessboard on a table, one piece already moved forward, morning light",
+   "move": "in"
+  },
+  {
+   "t": "Человек, который уже освоился в комнате, ощущает себя увереннее.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) comfortably leaning on a windowsill in the meeting room"
+  },
+  {
+   "t": "А тот, кто вбегает в последнюю секунду, ещё несколько минут чувствует себя гостем.",
+   "img": "a late round-headed man awkwardly standing in a doorway, everyone looking at him"
+  },
+  {
+   "t": "Так что ранний приход — это не только про вежливость. Это ещё и про силу.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing tall in the empty hall, a long shadow stretching across the floor",
+   "move": "in_up"
+  },
+  {
+   "t": "Тихую, незаметную — но очень реальную.",
+   "img": "silhouette of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) by a big window, the sun rising over the city",
+   "move": "out"
+  },
+  {
+   "t": "Самое интересное: такие люди приходят заранее даже туда, где их никто не ждёт.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) alone at dawn on an empty sports ground, stretching",
+   "cap": "#5 ДЕРЖИТ СЛОВО",
+   "move": "in"
+  },
+  {
+   "t": "На тренировку, которую можно было пропустить.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) jogging alone on a foggy running track at dawn"
+  },
+  {
+   "t": "К врачу, который всё равно примет с опозданием.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting in an empty clinic waiting room with green walls, a closed doctor's door"
+  },
+  {
+   "t": "На поезд, который уходит только через сорок минут.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on an empty railway platform, the station clock far from departure time",
+   "cap": "40 МИНУТ"
+  },
+  {
+   "t": "В пустой кинозал, где ещё даже не выключили свет.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) sitting alone in a big empty cinema hall with the lights still on"
+  },
+  {
+   "t": "Потому что их пунктуальность — не для других. Это договор с самим собой.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) looking into a bathroom mirror, his reflection looks back strict and calm",
+   "move": "in"
+  },
+  {
+   "t": "«Я сказал — значит, сделаю». Даже если никто не узнает.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) shaking hands with his own reflection through the mirror"
+  },
+  {
+   "t": "Психологи называют это внутренним локусом контроля.",
+   "img": "cutaway of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s round head with a small steering wheel inside it",
+   "cap": "ЛОКУС КОНТРОЛЯ",
+   "move": "in"
+  },
+  {
+   "t": "Это ощущение, что твоя жизнь зависит прежде всего от тебя.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) steering an old wooden boat through calm water"
+  },
+  {
+   "t": "Не от обстоятельств, не от начальника, не от погоды и не от везения.",
+   "img": "a stormy sky, an angry boss figure, a falling dice and rain clouds drawn as small vignettes"
+  },
+  {
+   "t": "Люди с внешним локусом контроля говорят: «Я опоздал, потому что были пробки».",
+   "img": "a round-headed man shrugging and pointing at a traffic jam behind him"
+  },
+  {
+   "t": "Люди с внутренним говорят: «Я не учёл пробки». И в следующий раз просто выходят раньше.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) leaving home at dawn while the street is still empty"
+  },
+  {
+   "t": "Звучит строго. Но в этом есть огромная сила.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing firm against strong wind on a bridge, scarf blowing"
+  },
+  {
+   "t": "Каждое маленькое сдержанное обещание — это кирпичик доверия к самому себе.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) laying a brick onto a low wall he is building"
+  },
+  {
+   "t": "Сегодня ты пришёл вовремя. Завтра сделал то, что собирался.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking up a staircase where each step is a small brick, morning light",
+   "move": "in_up"
+  },
+  {
+   "t": "Через месяц ты уже знаешь о себе главное: на меня можно положиться.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing proudly next to a finished small brick house"
+  },
+  {
+   "t": "А человек, который доверяет себе, способен на большие вещи.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at the foot of a big mountain, looking up with determination",
+   "move": "in_up"
+  },
+  {
+   "t": "Начать бизнес. Выучить язык. Изменить жизнь.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) opening a small shop door; studying with a notebook; walking on a long sunny road"
+  },
+  {
+   "t": "Потому что большие дела состоят из тех же маленьких обещаний.",
+   "img": "a great brick tower made of thousands of small bricks rising into the clouds",
+   "move": "in_up"
+  },
+  {
+   "t": "Пунктуальность — это не про часы. Это про характер, который выковывается в мелочах.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) as a blacksmith hammering a small glowing piece of metal on an anvil"
+  },
+  {
+   "t": "Каждый день. Когда никто не смотрит.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) working late alone under a lamp in a dark empty office",
+   "move": "out"
+  },
+  {
+   "t": "И вот последняя черта. Та, о которой я обещал рассказать.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) under an umbrella in the rain in front of a cinema, nobody around",
+   "cap": "#6 ИМ ОДИНОКО",
+   "move": "in"
+  },
+  {
+   "t": "Люди, которые всегда приходят заранее, очень много ждут.",
+   "img": "a long row of benches with the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waiting alone on one of them",
+   "move": "pan_right"
+  },
+  {
+   "t": "Ждут друзей. Ждут коллег.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) at a cafe table with two empty chairs; at an office door alone"
+  },
+  {
+   "t": "Ждут тех, кого любят.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a small bouquet of flowers at a railway station, looking at arriving people"
+  },
+  {
+   "t": "И в этих минутах ожидания есть особое чувство. Тихое. Немного горькое.",
+   "img": "close-up of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s face, rain drops on the umbrella edge, a quiet sad look",
+   "move": "in"
+  },
+  {
+   "t": "Как будто ты всегда чуть-чуть один — даже когда собираешься к людям.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking toward a brightly lit window full of people, while he is still in the dark street"
+  },
+  {
+   "t": "Иногда эта привычка родом из детства.",
+   "img": "an old school building in autumn, yellow leaves on the ground",
+   "move": "in"
+  },
+  {
+   "t": "Из ситуаций, где на взрослых нельзя было положиться.",
+   "img": "a small round-headed child with a big backpack standing alone at the school gate in the evening"
+  },
+  {
+   "t": "Где ребёнок слишком рано понял: если хочешь, чтобы всё было хорошо, — рассчитывай только на себя.",
+   "img": "the same child tying his own shoelaces and checking a big old watch on his wrist"
+  },
+  {
+   "t": "Он вырос. Стал надёжным, собранным, ответственным.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) as an adult walking out of the same school gate, confident"
+  },
+  {
+   "t": "Тем, кому доверяют ключи и важные дела.",
+   "img": "a colleague handing the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) a ring of keys and a folder"
+  },
+  {
+   "t": "Но где-то внутри до сих пор живёт тот маленький человек, который стоит у школьных ворот и смотрит на дорогу.",
+   "img": "cutaway of the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch)'s round head; inside it the small child stands at a school gate looking at a road",
+   "move": "in"
+  },
+  {
+   "t": "Поэтому, если в твоей жизни есть такой человек — не смейся над его привычкой.",
+   "img": "two round-headed friends laughing and pointing at a watch, one of them stopping himself"
+  },
+  {
+   "t": "Не говори «да что ты вечно так рано». Просто постарайся прийти вовремя.",
+   "img": "a friend hurrying toward the cinema where the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) waits, arriving right on time"
+  },
+  {
+   "t": "Для тебя это пять минут.",
+   "img": "a wristwatch with a small glowing sector on the dial",
+   "cap": "5 МИНУТ",
+   "move": "in"
+  },
+  {
+   "t": "Для него — знак: «Ты важен. На меня можно положиться».",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) smiling warmly as his friend arrives, both under one umbrella"
+  },
+  {
+   "t": "А если этот человек — ты, то помни: твоя надёжность — это дар.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) holding a small glowing gift box in his hands",
+   "move": "in"
+  },
+  {
+   "t": "Но ты не обязан всё время ждать других.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) standing up from a bench and stepping away from it"
+  },
+  {
+   "t": "Иногда можно позволить миру немного подождать тебя.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) slowly strolling through a sunny park, not looking at his watch, birds flying"
+  },
+  {
+   "t": "Итак, люди, которые всегда приходят заранее.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a city street at sunrise, golden light",
+   "move": "out"
+  },
+  {
+   "t": "Первое — они живут на шаг впереди. Второе — для них время — это уважение.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) half a step ahead of a crowd; an hourglass with falling hearts",
+   "cap": "6 ЧЕРТ"
+  },
+  {
+   "t": "Третье — контроль даёт им покой. Четвёртое — они замечают то, что другие пропускают.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) calm on a bench with coffee; watching a meeting room from the doorway"
+  },
+  {
+   "t": "Пятое — они держат слово даже перед собой. И шестое — за их надёжностью часто прячется тихое одиночество.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) building a brick wall; waiting alone under an umbrella"
+  },
+  {
+   "t": "А теперь напиши в комментариях: сколько из шести черт совпало с тобой? Одна, три, все шесть?",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) turns toward the viewer and looks straight at the camera, curious",
+   "move": "in"
+  },
+  {
+   "t": "Мне правда интересно — я читаю каждый комментарий.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) reading a long paper scroll of letters by a lamp"
+  },
+  {
+   "t": "И если ты сам — тот самый человек, который всегда приходит первым, — поставь лайк.",
+   "img": "a row of round-headed people waiting early at different places, each with a wristwatch",
+   "move": "pan_left"
+  },
+  {
+   "t": "Пусть хоть раз кто-то оказался рядом вовремя.",
+   "img": "a friend sitting down next to the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) on a bench right on time, both smiling"
+  },
+  {
+   "t": "Подписывайся: впереди ещё много психологии обычных людей, которые на самом деле совсем не обычные.",
+   "img": "a busy evening city street full of different round-headed people, warm lit windows",
+   "move": "out"
+  },
+  {
+   "t": "До встречи. И приходи пораньше.",
+   "img": "the hero (a round-headed man with peach skin, dark grey wool coat, teal scarf and a wristwatch) walking away along an empty night street under lamps, glancing at his watch with a small smile",
+   "move": "out"
+  }
+ ]
+}
